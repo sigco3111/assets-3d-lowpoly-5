@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bamboo Tunnel (HDRI)",
+  "file": "release:polyhaven-bamboo_tunnel-v1/polyhaven-bamboo_tunnel.zip",
+  "zip": "polyhaven-bamboo_tunnel.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bamboo_tunnel",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,medium contrast,natural light,tunnel,dry,dense,partially shaded",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

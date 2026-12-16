@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cayley Interior (HDRI)",
+  "file": "release:polyhaven-cayley_interior-v1/polyhaven-cayley_interior.zip",
+  "zip": "polyhaven-cayley_interior.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/cayley_interior",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,sunrise-sunset,lamp,table,window,glass",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

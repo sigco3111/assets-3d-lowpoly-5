@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Aft Lounge (HDRI)",
+  "file": "release:polyhaven-aft_lounge-v1/polyhaven-aft_lounge.zip",
+  "zip": "polyhaven-aft_lounge.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/aft_lounge",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,sunrise-sunset,lounge,chair,ship,stage",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

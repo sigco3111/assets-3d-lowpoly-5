@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Autumn Hill View (HDRI)",
+  "file": "release:polyhaven-autumn_hill_view-v1/polyhaven-autumn_hill_view.zip",
+  "zip": "polyhaven-autumn_hill_view.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/autumn_hill_view",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,sun,hilltop,autumn,field",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

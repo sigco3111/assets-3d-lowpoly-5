@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Blue Grotto (HDRI)",
+  "file": "release:polyhaven-blue_grotto-v1/polyhaven-blue_grotto.zip",
+  "zip": "polyhaven-blue_grotto.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/blue_grotto",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,morning-afternoon,tree,waterfall,river,rock",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

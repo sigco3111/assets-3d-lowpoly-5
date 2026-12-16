@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Church Stairway (HDRI)",
+  "file": "release:polyhaven-church_stairway-v1/polyhaven-church_stairway.zip",
+  "zip": "polyhaven-church_stairway.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/church_stairway",
+  "license": "CC0",
+  "author": "Dario Barresi",
+  "tags": "3d,poly haven,cc0,hdri,indoor,natural light,high contrast,wooden staircase,stained glass,wooden ceiling,historic architecture",
+  "attr": "optional: Dario Barresi (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

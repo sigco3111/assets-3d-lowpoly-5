@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Acoustical Shell (HDRI)",
+  "file": "release:polyhaven-acoustical_shell-v1/polyhaven-acoustical_shell.zip",
+  "zip": "polyhaven-acoustical_shell.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/acoustical_shell",
+  "license": "CC0",
+  "author": "Alexander Scholten",
+  "tags": "3d,poly haven,cc0,hdri,indoor,outdoor,natural light,stage,promenade,tree,garden",
+  "attr": "optional: Alexander Scholten (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

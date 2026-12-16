@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Beach Parking (HDRI)",
+  "file": "release:polyhaven-beach_parking-v1/polyhaven-beach_parking.zip",
+  "zip": "polyhaven-beach_parking.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/beach_parking",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,urban,road,parking,fog,backplates",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

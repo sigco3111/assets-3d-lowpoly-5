@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Colorful Studio (HDRI)",
+  "file": "release:polyhaven-colorful_studio-v1/polyhaven-colorful_studio.zip",
+  "zip": "polyhaven-colorful_studio.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/colorful_studio",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,high contrast,couch,bar,bottle,incandescent",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

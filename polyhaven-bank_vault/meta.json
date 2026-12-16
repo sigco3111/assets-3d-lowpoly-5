@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bank Vault (HDRI)",
+  "file": "release:polyhaven-bank_vault-v1/polyhaven-bank_vault.zip",
+  "zip": "polyhaven-bank_vault.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bank_vault",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,artificial light,cage,bars,concrete,fluorescent",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

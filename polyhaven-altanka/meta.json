@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Altanka (HDRI)",
+  "file": "release:polyhaven-altanka-v1/polyhaven-altanka.zip",
+  "zip": "polyhaven-altanka.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/altanka",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,sunrise-sunset,tree,park,path,europe",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cayley Lookout (HDRI)",
+  "file": "release:polyhaven-cayley_lookout-v1/polyhaven-cayley_lookout.zip",
+  "zip": "polyhaven-cayley_lookout.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/cayley_lookout",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,balcony,dam,lake,mountain",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

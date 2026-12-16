@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bloem Olive House (HDRI)",
+  "file": "release:polyhaven-bloem_olive_house-v1/polyhaven-bloem_olive_house.zip",
+  "zip": "polyhaven-bloem_olive_house.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bloem_olive_house",
+  "license": "CC0",
+  "author": "Jenelle van Heerden, Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,natural light,brick,house,architecture,parking",
+  "attr": "optional: Jenelle van Heerden, Greg Zaal (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

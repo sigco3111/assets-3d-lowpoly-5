@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Blaubeuren Outskirts (HDRI)",
+  "file": "release:polyhaven-blaubeuren_outskirts-v1/polyhaven-blaubeuren_outskirts.zip",
+  "zip": "polyhaven-blaubeuren_outskirts.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/blaubeuren_outskirts",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,morning-afternoon,tree,rock,path,autumn",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Boma (HDRI)",
+  "file": "release:polyhaven-boma-v1/polyhaven-boma.zip",
+  "zip": "polyhaven-boma.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/boma",
+  "license": "CC0",
+  "author": "Greg Zaal, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,natural light,bench,restaurant,arch,brick",
+  "attr": "optional: Greg Zaal, Jarod Guest (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

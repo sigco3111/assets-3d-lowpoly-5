@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bismarckturm (HDRI)",
+  "file": "release:polyhaven-bismarckturm-v1/polyhaven-bismarckturm.zip",
+  "zip": "polyhaven-bismarckturm.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bismarckturm",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,sunrise-sunset,tree,grass,path,view",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

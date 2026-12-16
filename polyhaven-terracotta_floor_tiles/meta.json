@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Terracotta Floor Tiles (Texture)",
+  "file": "release:polyhaven-terracotta_floor_tiles-v1/polyhaven-terracotta_floor_tiles.zip",
+  "zip": "polyhaven-terracotta_floor_tiles.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/terracotta_floor_tiles",
+  "license": "CC0",
+  "author": "Dimitrios Savva",
+  "tags": "3d,poly haven,cc0,texture,man made,indoor,tiles,terracotta,tiles,ceramic,square",
+  "attr": "optional: Dimitrios Savva (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 texture (1k). Source page states CC0.",
+  "kind": "pack"
+}

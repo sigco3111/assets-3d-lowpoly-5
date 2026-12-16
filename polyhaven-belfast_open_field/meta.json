@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Belfast Open Field (HDRI)",
+  "file": "release:polyhaven-belfast_open_field-v1/polyhaven-belfast_open_field.zip",
+  "zip": "polyhaven-belfast_open_field.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/belfast_open_field",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,tree,grass,field,hill",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

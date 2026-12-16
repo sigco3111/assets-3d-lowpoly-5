@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Artist Workshop (HDRI)",
+  "file": "release:polyhaven-artist_workshop-v1/polyhaven-artist_workshop.zip",
+  "zip": "polyhaven-artist_workshop.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/artist_workshop",
+  "license": "CC0",
+  "author": "Oliksiy Yakovlyev",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,midday,painting,canvas,window,art",
+  "attr": "optional: Oliksiy Yakovlyev (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

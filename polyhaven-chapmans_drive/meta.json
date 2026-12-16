@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Chapman's Drive (HDRI)",
+  "file": "release:polyhaven-chapmans_drive-v1/polyhaven-chapmans_drive.zip",
+  "zip": "polyhaven-chapmans_drive.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/chapmans_drive",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,morning-afternoon,road,sun,cliff,backplates",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cedar Bridge 2 (HDRI)",
+  "file": "release:polyhaven-cedar_bridge_2-v1/polyhaven-cedar_bridge_2.zip",
+  "zip": "polyhaven-cedar_bridge_2.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/cedar_bridge_2",
+  "license": "CC0",
+  "author": "Dario Barresi",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,urban,overpass,bridge,road,sidewalk",
+  "attr": "optional: Dario Barresi (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Autumn Hilly Field (HDRI)",
+  "file": "release:polyhaven-autumn_hilly_field-v1/polyhaven-autumn_hilly_field.zip",
+  "zip": "polyhaven-autumn_hilly_field.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/autumn_hilly_field",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,sun,grass,field,rolling hills",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

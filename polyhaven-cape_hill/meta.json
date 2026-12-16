@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cape Hill (HDRI)",
+  "file": "release:polyhaven-cape_hill-v1/polyhaven-cape_hill.zip",
+  "zip": "polyhaven-cape_hill.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/cape_hill",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,rock,shrub,view,ocean",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

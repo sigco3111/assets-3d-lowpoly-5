@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cave Wall (HDRI)",
+  "file": "release:polyhaven-cave_wall-v1/polyhaven-cave_wall.zip",
+  "zip": "polyhaven-cave_wall.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/cave_wall",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,indoor,nature,rock,tree,wall,river",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

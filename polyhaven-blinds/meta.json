@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Blinds (HDRI)",
+  "file": "release:polyhaven-blinds-v1/polyhaven-blinds.zip",
+  "zip": "polyhaven-blinds.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/blinds",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,morning-afternoon,kitchen,window,counter,table",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

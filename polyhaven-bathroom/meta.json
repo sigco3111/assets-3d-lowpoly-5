@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bathroom (HDRI)",
+  "file": "release:polyhaven-bathroom-v1/polyhaven-bathroom.zip",
+  "zip": "polyhaven-bathroom.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bathroom",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,medium contrast,bath,basin,tiles,sink",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

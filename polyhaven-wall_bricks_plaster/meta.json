@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Wall Bricks Plaster (Texture)",
+  "file": "release:polyhaven-wall_bricks_plaster-v1/polyhaven-wall_bricks_plaster.zip",
+  "zip": "polyhaven-wall_bricks_plaster.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/wall_bricks_plaster",
+  "license": "CC0",
+  "author": "Rob Tuytel",
+  "tags": "3d,poly haven,cc0,texture,plaster-concrete,brick,man made,rough,uneven,damaged,plastered",
+  "attr": "optional: Rob Tuytel (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 texture (1k). Source page states CC0.",
+  "kind": "pack"
+}

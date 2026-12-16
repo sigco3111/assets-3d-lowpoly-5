@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Bellapais Abbey Ruins (HDRI)",
+  "file": "release:polyhaven-bellapais_abbey_ruins-v1/polyhaven-bellapais_abbey_ruins.zip",
+  "zip": "polyhaven-bellapais_abbey_ruins.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/bellapais_abbey_ruins",
+  "license": "CC0",
+  "author": "Jarod Guest, Dimitrios Savva",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,natural light,abandoned,ruin,rubble,abbey",
+  "attr": "optional: Jarod Guest, Dimitrios Savva (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

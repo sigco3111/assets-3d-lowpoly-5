@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Chapel Day (HDRI)",
+  "file": "release:polyhaven-chapel_day-v1/polyhaven-chapel_day.zip",
+  "zip": "polyhaven-chapel_day.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/chapel_day",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,artificial light,chair,bench,cross,altar",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

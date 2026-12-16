@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Birchwood (HDRI)",
+  "file": "release:polyhaven-birchwood-v1/polyhaven-birchwood.zip",
+  "zip": "polyhaven-birchwood.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/birchwood",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,sunrise-sunset,tree,snow,winter,river",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

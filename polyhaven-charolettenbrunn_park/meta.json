@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Charolettenbrunn Park (HDRI)",
+  "file": "release:polyhaven-charolettenbrunn_park-v1/polyhaven-charolettenbrunn_park.zip",
+  "zip": "polyhaven-charolettenbrunn_park.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/charolettenbrunn_park",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,grass,field,sun,tree",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-16",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}
