@@ -1,0 +1,14 @@
+{
+  "name": "Habitable House",
+  "file": "oga-habitable-house/oga-habitable-house.zip",
+  "zip": "oga-habitable-house.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/habitable-house",
+  "license": "CC0",
+  "author": "byzmod3d",
+  "tags": "3d,opengameart,cc0,house",
+  "attr": "optional: byzmod3d (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

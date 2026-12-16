@@ -1,0 +1,14 @@
+{
+  "name": "voxel roboter",
+  "file": "oga-voxel-roboter/oga-voxel-roboter.zip",
+  "zip": "oga-voxel-roboter.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/voxel-roboter",
+  "license": "CC0",
+  "author": "mattn",
+  "tags": "3d,opengameart,cc0,voxel",
+  "attr": "optional: mattn (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

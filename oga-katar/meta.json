@@ -1,0 +1,14 @@
+{
+  "name": "katar",
+  "file": "oga-katar/oga-katar.zip",
+  "zip": "oga-katar.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/katar",
+  "license": "CC0",
+  "author": "tbbk",
+  "tags": "3d,opengameart,cc0,melee,weapon,exotic,Blender 3d",
+  "attr": "optional: tbbk (OpenGameArt)",
+  "date": "2026-12-16",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
