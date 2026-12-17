@@ -1,0 +1,13 @@
+{
+  "name": "구름 어딘가 항구 철물 장식 5종",
+  "url": "https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/docs/ASSET_PIPELINE.md#licensing",
+  "author": "georgevibing and contributors",
+  "zip": "clouds-dock-ironwork.zip",
+  "file": "clouds-dock-ironwork/clouds-dock-ironwork.zip",
+  "preview": "preview.png",
+  "tags": "steampunk,harbour,architecture,bronze,architecture-kit,glb,건축,항구,스팀펑크",
+  "license": "MIT",
+  "attr": "georgevibing and contributors 저작권 및 MIT 전문 보존 (ZIP 동봉)",
+  "date": "2026-12-17",
+  "notes": "항구 주물 장식 5개가 들어 있는 GLB 1개. 원작 생성 스크립트 및 별도 게임 재질은 포함하지 않음."
+}
