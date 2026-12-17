@@ -1,0 +1,13 @@
+{
+  "name": "MPFB 리깅 인간형 캐릭터 4종 (GLB 7개)",
+  "url": "https://github.com/sigco3111/mpfb-character-skill",
+  "zip": "mpfb-rigged-characters.zip",
+  "file": "mpfb-rigged-characters/mpfb-rigged-characters.zip",
+  "preview": "preview.png",
+  "tags": "mpfb,makehuman,humanoid,character,animated,rigged,meshopt,glb,인간형,캐릭터",
+  "author": "MakeHuman Community / Quaternius / sigco3111 (데모 변경)",
+  "license": "CC0",
+  "attr": "MakeHuman 시스템 팩 및 Quaternius Godot Standard CC0 명시 (출처·고지 동봉)",
+  "date": "2026-12-17",
+  "notes": "기본 ZIP: 캐릭터 1 일반판 + 2~4 Meshopt 경량판. 같은 자료 폴더에 2~4 일반판 ZIP 3개(총 GLB 7개). 모든 모델에 제자리 걷기·달리기 등 동작 5종."
+}
