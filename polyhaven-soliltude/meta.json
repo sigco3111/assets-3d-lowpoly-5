@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Soliltude (HDRI)",
+  "file": "release:polyhaven-soliltude-v1/polyhaven-soliltude.zip",
+  "zip": "polyhaven-soliltude.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/soliltude",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,grass,field,europe,architecture",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

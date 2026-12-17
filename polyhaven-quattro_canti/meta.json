@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Quattro Canti (HDRI)",
+  "file": "release:polyhaven-quattro_canti-v1/polyhaven-quattro_canti.zip",
+  "zip": "polyhaven-quattro_canti.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/quattro_canti",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,sunrise-sunset,europe,architecture,square,road",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

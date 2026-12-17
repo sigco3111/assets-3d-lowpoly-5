@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Qwantani Sunset (HDRI)",
+  "file": "release:polyhaven-qwantani_sunset-v1/polyhaven-qwantani_sunset.zip",
+  "zip": "polyhaven-qwantani_sunset.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/qwantani_sunset",
+  "license": "CC0",
+  "author": "Greg Zaal, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,mountain,view,dam,lake",
+  "attr": "optional: Greg Zaal, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

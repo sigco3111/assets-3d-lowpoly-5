@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Simon's Town Rocks (HDRI)",
+  "file": "release:polyhaven-simons_town_rocks-v1/polyhaven-simons_town_rocks.zip",
+  "zip": "polyhaven-simons_town_rocks.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/simons_town_rocks",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,ocean,rock,hill,backplates",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

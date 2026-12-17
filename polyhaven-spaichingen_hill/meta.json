@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Spaichingen Hill (HDRI)",
+  "file": "release:polyhaven-spaichingen_hill-v1/polyhaven-spaichingen_hill.zip",
+  "zip": "polyhaven-spaichingen_hill.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/spaichingen_hill",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,natural light,sun,grass,field,tree",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

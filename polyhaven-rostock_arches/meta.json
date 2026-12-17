@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Rostock Arches (HDRI)",
+  "file": "release:polyhaven-rostock_arches-v1/polyhaven-rostock_arches.zip",
+  "zip": "polyhaven-rostock_arches.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/rostock_arches",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,artificial light,night,europe,architecture,germany,street",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

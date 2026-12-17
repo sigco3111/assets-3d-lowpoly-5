@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Studio Country Hall (HDRI)",
+  "file": "release:polyhaven-studio_country_hall-v1/polyhaven-studio_country_hall.zip",
+  "zip": "polyhaven-studio_country_hall.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/studio_country_hall",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,indoor,medium contrast,urban,studio,wood,rustic,kitchen",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

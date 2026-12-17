@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Old Quarry Gerlingen (HDRI)",
+  "file": "release:polyhaven-old_quarry_gerlingen-v1/polyhaven-old_quarry_gerlingen.zip",
+  "zip": "polyhaven-old_quarry_gerlingen.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/old_quarry_gerlingen",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,forest,autumn,tree,grass",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

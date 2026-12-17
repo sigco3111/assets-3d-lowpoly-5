@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Rotes Rathaus (HDRI)",
+  "file": "release:polyhaven-rotes_rathaus-v1/polyhaven-rotes_rathaus.zip",
+  "zip": "polyhaven-rotes_rathaus.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/rotes_rathaus",
+  "license": "CC0",
+  "author": "Alexander Scholten",
+  "tags": "3d,poly haven,cc0,hdri,natural light,sunrise-sunset,outdoor,europe,building,architecture,street",
+  "attr": "optional: Alexander Scholten (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

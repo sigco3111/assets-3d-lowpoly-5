@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Smelting Tower Interior (HDRI)",
+  "file": "release:polyhaven-smelting_tower_interior-v1/polyhaven-smelting_tower_interior.zip",
+  "zip": "polyhaven-smelting_tower_interior.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/smelting_tower_interior",
+  "license": "CC0",
+  "author": "Savva Zakharov",
+  "tags": "3d,poly haven,cc0,hdri,natural light,indoor,urban,stone tower,rock,arched doorway,historical",
+  "attr": "optional: Savva Zakharov (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

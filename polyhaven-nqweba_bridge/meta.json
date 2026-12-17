@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Nqweba Bridge (HDRI)",
+  "file": "release:polyhaven-nqweba_bridge-v1/polyhaven-nqweba_bridge.zip",
+  "zip": "polyhaven-nqweba_bridge.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/nqweba_bridge",
+  "license": "CC0",
+  "author": "Dario Barresi",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,natural light,dam,bridge,lake,reservoir",
+  "attr": "optional: Dario Barresi (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

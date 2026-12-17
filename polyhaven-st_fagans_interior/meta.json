@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven St. Fagans Interior (HDRI)",
+  "file": "release:polyhaven-st_fagans_interior-v1/polyhaven-st_fagans_interior.zip",
+  "zip": "polyhaven-st_fagans_interior.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/st_fagans_interior",
+  "license": "CC0",
+  "author": "Morgan Evans",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,low contrast,bench,couch,lobby,modern",
+  "attr": "optional: Morgan Evans (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

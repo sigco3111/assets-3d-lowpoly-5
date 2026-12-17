@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Preller Drive (HDRI)",
+  "file": "release:polyhaven-preller_drive-v1/polyhaven-preller_drive.zip",
+  "zip": "polyhaven-preller_drive.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/preller_drive",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,nature,tree,long grass,house,street light",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

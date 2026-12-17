@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Neurathen Rock Castle (HDRI)",
+  "file": "release:polyhaven-neurathen_rock_castle-v1/polyhaven-neurathen_rock_castle.zip",
+  "zip": "polyhaven-neurathen_rock_castle.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/neurathen_rock_castle",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,sunrise-sunset,sun,tree,cliff,valley",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

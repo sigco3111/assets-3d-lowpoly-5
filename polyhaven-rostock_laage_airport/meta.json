@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Rostock-Laage Airport (HDRI)",
+  "file": "release:polyhaven-rostock_laage_airport-v1/polyhaven-rostock_laage_airport.zip",
+  "zip": "polyhaven-rostock_laage_airport.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/rostock_laage_airport",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,low contrast,natural light,airport,hall,warehouse,high ceiling",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

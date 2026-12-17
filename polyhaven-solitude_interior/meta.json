@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Solitude Interior (HDRI)",
+  "file": "release:polyhaven-solitude_interior-v1/polyhaven-solitude_interior.zip",
+  "zip": "polyhaven-solitude_interior.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/solitude_interior",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,indoor,medium contrast,urban,architecture,europe,building,column",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

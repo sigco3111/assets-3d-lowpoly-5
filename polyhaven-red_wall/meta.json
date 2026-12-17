@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Red Wall (HDRI)",
+  "file": "release:polyhaven-red_wall-v1/polyhaven-red_wall.zip",
+  "zip": "polyhaven-red_wall.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/red_wall",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,morning-afternoon,europe,autumn,building,architecture",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

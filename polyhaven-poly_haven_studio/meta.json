@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Poly Haven Studio (HDRI)",
+  "file": "release:polyhaven-poly_haven_studio-v1/polyhaven-poly_haven_studio.zip",
+  "zip": "polyhaven-poly_haven_studio.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/poly_haven_studio",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,low contrast,indoor,urban,chair,office,table,heater",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

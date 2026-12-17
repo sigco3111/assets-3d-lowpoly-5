@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Skylit Garage (HDRI)",
+  "file": "release:polyhaven-skylit_garage-v1/polyhaven-skylit_garage.zip",
+  "zip": "polyhaven-skylit_garage.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/skylit_garage",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,medium contrast,road,parking,pillar,backplates",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

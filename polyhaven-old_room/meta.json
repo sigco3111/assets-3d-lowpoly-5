@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Old Room (HDRI)",
+  "file": "release:polyhaven-old_room-v1/polyhaven-old_room.zip",
+  "zip": "polyhaven-old_room.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/old_room",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,morning-afternoon,window,arch,fireplace,backplates",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

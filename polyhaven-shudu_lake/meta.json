@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Shudu Lake (HDRI)",
+  "file": "release:polyhaven-shudu_lake-v1/polyhaven-shudu_lake.zip",
+  "zip": "polyhaven-shudu_lake.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/shudu_lake",
+  "license": "CC0",
+  "author": "Alex Radosnov",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,overcast,lake,platform,wood floor,hill",
+  "attr": "optional: Alex Radosnov (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

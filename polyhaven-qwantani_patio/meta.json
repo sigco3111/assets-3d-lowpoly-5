@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Qwantani Patio (HDRI)",
+  "file": "release:polyhaven-qwantani_patio-v1/polyhaven-qwantani_patio.zip",
+  "zip": "polyhaven-qwantani_patio.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/qwantani_patio",
+  "license": "CC0",
+  "author": "Greg Zaal, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,urban,tile,brick,table,chair",
+  "attr": "optional: Greg Zaal, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Round Platform (HDRI)",
+  "file": "release:polyhaven-round_platform-v1/polyhaven-round_platform.zip",
+  "zip": "polyhaven-round_platform.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/round_platform",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,urban,brick,street,square,backplates",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

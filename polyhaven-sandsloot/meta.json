@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Sandsloot (HDRI)",
+  "file": "release:polyhaven-sandsloot-v1/polyhaven-sandsloot.zip",
+  "zip": "polyhaven-sandsloot.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/sandsloot",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,artificial light,night,outdoor,sand,beach,dam,tree",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

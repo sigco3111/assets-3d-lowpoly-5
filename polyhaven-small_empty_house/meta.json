@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Small Empty House (HDRI)",
+  "file": "release:polyhaven-small_empty_house-v1/polyhaven-small_empty_house.zip",
+  "zip": "polyhaven-small_empty_house.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/small_empty_house",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,morning-afternoon,house,tile,lamp,door",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

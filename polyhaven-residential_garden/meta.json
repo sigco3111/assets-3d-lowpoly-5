@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Residential Garden (HDRI)",
+  "file": "release:polyhaven-residential_garden-v1/polyhaven-residential_garden.zip",
+  "zip": "polyhaven-residential_garden.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/residential_garden",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,midday,building,grass,apartment,backplates",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

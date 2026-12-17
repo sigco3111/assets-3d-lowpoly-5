@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Radkow Lake (HDRI)",
+  "file": "release:polyhaven-radkow_lake-v1/polyhaven-radkow_lake.zip",
+  "zip": "polyhaven-radkow_lake.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/radkow_lake",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,sun,lake,pavement,shore",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Pizzo Pernice (Pure Sky) (HDRI)",
+  "file": "release:polyhaven-pizzo_pernice_puresky-v1/polyhaven-pizzo_pernice_puresky.zip",
+  "zip": "polyhaven-pizzo_pernice_puresky.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/pizzo_pernice_puresky",
+  "license": "CC0",
+  "author": "Andreas Mischok, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,pure skies",
+  "attr": "optional: Andreas Mischok, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

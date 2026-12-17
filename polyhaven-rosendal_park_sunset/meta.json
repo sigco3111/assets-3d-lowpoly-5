@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Rosendal Park Sunset (HDRI)",
+  "file": "release:polyhaven-rosendal_park_sunset-v1/polyhaven-rosendal_park_sunset.zip",
+  "zip": "polyhaven-rosendal_park_sunset.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/rosendal_park_sunset",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,field,dry grass,park",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

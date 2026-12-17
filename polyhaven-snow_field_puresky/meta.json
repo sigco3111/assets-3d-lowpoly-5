@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Snow Field (Pure Sky) (HDRI)",
+  "file": "release:polyhaven-snow_field_puresky-v1/polyhaven-snow_field_puresky.zip",
+  "zip": "polyhaven-snow_field_puresky.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/snow_field_puresky",
+  "license": "CC0",
+  "author": "Jarod Guest, Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,skies,pure skies",
+  "attr": "optional: Jarod Guest, Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

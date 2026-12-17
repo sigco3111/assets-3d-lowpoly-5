@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven PAV Studio 01 (HDRI)",
+  "file": "release:polyhaven-pav_studio_01-v1/polyhaven-pav_studio_01.zip",
+  "zip": "polyhaven-pav_studio_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/pav_studio_01",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,studio,urban,artificial light,white,photo,infinity,rectangle",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

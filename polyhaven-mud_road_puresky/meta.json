@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Mud Road (Pure Sky) (HDRI)",
+  "file": "release:polyhaven-mud_road_puresky-v1/polyhaven-mud_road_puresky.zip",
+  "zip": "polyhaven-mud_road_puresky.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/mud_road_puresky",
+  "license": "CC0",
+  "author": "Sergey Rudavin, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,pure skies",
+  "attr": "optional: Sergey Rudavin, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

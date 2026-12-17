@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Quadrangle Cloudy (HDRI)",
+  "file": "release:polyhaven-quadrangle_cloudy-v1/polyhaven-quadrangle_cloudy.zip",
+  "zip": "polyhaven-quadrangle_cloudy.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/quadrangle_cloudy",
+  "license": "CC0",
+  "author": "Savva Zakharov",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,urban,hedge,courtyard,grass,pavement",
+  "attr": "optional: Savva Zakharov (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

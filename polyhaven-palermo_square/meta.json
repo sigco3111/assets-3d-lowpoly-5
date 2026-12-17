@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Palermo Square (HDRI)",
+  "file": "release:polyhaven-palermo_square-v1/polyhaven-palermo_square.zip",
+  "zip": "polyhaven-palermo_square.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/palermo_square",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,sunrise-sunset,city,town,europe,square",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Orbita (HDRI)",
+  "file": "release:polyhaven-orbita-v1/polyhaven-orbita.zip",
+  "zip": "polyhaven-orbita.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/orbita",
+  "license": "CC0",
+  "author": "Alex Radosnov",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,natural light,road,barrier,narrow,curved",
+  "attr": "optional: Alex Radosnov (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

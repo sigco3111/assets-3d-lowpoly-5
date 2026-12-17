@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Quadrangle Sunny (HDRI)",
+  "file": "release:polyhaven-quadrangle_sunny-v1/polyhaven-quadrangle_sunny.zip",
+  "zip": "polyhaven-quadrangle_sunny.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/quadrangle_sunny",
+  "license": "CC0",
+  "author": "Savva Zakharov",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,high contrast,urban,hedge,courtyard,grass,pavement",
+  "attr": "optional: Savva Zakharov (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Scythian Tombs (HDRI)",
+  "file": "release:polyhaven-scythian_tombs-v1/polyhaven-scythian_tombs.zip",
+  "zip": "polyhaven-scythian_tombs.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/scythian_tombs",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,field,grass,backplates",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

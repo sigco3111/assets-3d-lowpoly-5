@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Royal Esplanade (HDRI)",
+  "file": "release:polyhaven-royal_esplanade-v1/polyhaven-royal_esplanade.zip",
+  "zip": "polyhaven-royal_esplanade.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/royal_esplanade",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,high contrast,mall,cruise,screen,balcony",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

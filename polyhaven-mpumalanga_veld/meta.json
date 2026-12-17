@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Mpumalanga Veld (HDRI)",
+  "file": "release:polyhaven-mpumalanga_veld-v1/polyhaven-mpumalanga_veld.zip",
+  "zip": "polyhaven-mpumalanga_veld.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/mpumalanga_veld",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,grass,view,sun,wind",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

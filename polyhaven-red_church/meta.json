@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Red Church (HDRI)",
+  "file": "release:polyhaven-red_church-v1/polyhaven-red_church.zip",
+  "zip": "polyhaven-red_church.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/red_church",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,urban,cobblestone,parking,autumn,bare trees",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

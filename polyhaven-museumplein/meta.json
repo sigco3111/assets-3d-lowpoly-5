@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Museumplein (HDRI)",
+  "file": "release:polyhaven-museumplein-v1/polyhaven-museumplein.zip",
+  "zip": "polyhaven-museumplein.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/museumplein",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,grass,building,tree,autumn",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

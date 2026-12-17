@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Rogland Sunset (HDRI)",
+  "file": "release:polyhaven-rogland_sunset-v1/polyhaven-rogland_sunset.zip",
+  "zip": "polyhaven-rogland_sunset.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/rogland_sunset",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,rocky,arid,desert,sun",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

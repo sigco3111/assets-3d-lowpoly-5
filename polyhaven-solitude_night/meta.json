@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Solitude Night (HDRI)",
+  "file": "release:polyhaven-solitude_night-v1/polyhaven-solitude_night.zip",
+  "zip": "polyhaven-solitude_night.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/solitude_night",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,night,field,moon,grass,architecture",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

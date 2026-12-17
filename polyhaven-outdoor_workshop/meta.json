@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Outdoor Workshop (HDRI)",
+  "file": "release:polyhaven-outdoor_workshop-v1/polyhaven-outdoor_workshop.zip",
+  "zip": "polyhaven-outdoor_workshop.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/outdoor_workshop",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,morning-afternoon,sun,dirt,farm,machine",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

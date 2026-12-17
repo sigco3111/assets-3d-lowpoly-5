@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Overcast Industrial Courtyard (HDRI)",
+  "file": "release:polyhaven-overcast_industrial_courtyard-v1/polyhaven-overcast_industrial_courtyard.zip",
+  "zip": "polyhaven-overcast_industrial_courtyard.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/overcast_industrial_courtyard",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,low contrast,natural light,bare,concrete,industrial,dull",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

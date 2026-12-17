@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Photo Studio Loft Hall (HDRI)",
+  "file": "release:polyhaven-photo_studio_loft_hall-v1/polyhaven-photo_studio_loft_hall.zip",
+  "zip": "polyhaven-photo_studio_loft_hall.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,indoor,medium contrast,urban,couch,wood,sunny,apartment",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

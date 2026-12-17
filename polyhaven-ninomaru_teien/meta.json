@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Ninomaru Teien (HDRI)",
+  "file": "release:polyhaven-ninomaru_teien-v1/polyhaven-ninomaru_teien.zip",
+  "zip": "polyhaven-ninomaru_teien.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/ninomaru_teien",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,sunrise-sunset,tree,garden,stair,path",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

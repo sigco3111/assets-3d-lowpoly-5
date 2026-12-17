@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Quarry 01 (HDRI)",
+  "file": "release:polyhaven-quarry_01-v1/polyhaven-quarry_01.zip",
+  "zip": "polyhaven-quarry_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/quarry_01",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,sun,sand,tracks",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

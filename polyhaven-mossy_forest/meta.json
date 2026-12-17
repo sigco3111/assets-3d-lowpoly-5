@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Mossy Forest (HDRI)",
+  "file": "release:polyhaven-mossy_forest-v1/polyhaven-mossy_forest.zip",
+  "zip": "polyhaven-mossy_forest.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/mossy_forest",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,morning-afternoon,path,rock,river,forest",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

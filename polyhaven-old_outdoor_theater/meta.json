@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Old Outdoor Theater (HDRI)",
+  "file": "release:polyhaven-old_outdoor_theater-v1/polyhaven-old_outdoor_theater.zip",
+  "zip": "polyhaven-old_outdoor_theater.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/old_outdoor_theater",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,urban,sun,arena,europe",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

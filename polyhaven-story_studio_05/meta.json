@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Story Studio 05 (HDRI)",
+  "file": "release:polyhaven-story_studio_05-v1/polyhaven-story_studio_05.zip",
+  "zip": "polyhaven-story_studio_05.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/story_studio_05",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,studio,indoor,artificial light,umbrella,softbox,infinity,lamp",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

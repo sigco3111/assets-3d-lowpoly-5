@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Niederwihl Forest (HDRI)",
+  "file": "release:polyhaven-niederwihl_forest-v1/polyhaven-niederwihl_forest.zip",
+  "zip": "polyhaven-niederwihl_forest.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/niederwihl_forest",
+  "license": "CC0",
+  "author": "Adrian Kubasa",
+  "tags": "3d,poly haven,cc0,hdri,low contrast,outdoor,natural light,forest,tree,log,moss",
+  "attr": "optional: Adrian Kubasa (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

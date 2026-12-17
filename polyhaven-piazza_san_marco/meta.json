@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Piazza San Marco (HDRI)",
+  "file": "release:polyhaven-piazza_san_marco-v1/polyhaven-piazza_san_marco.zip",
+  "zip": "polyhaven-piazza_san_marco.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/piazza_san_marco",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,sunrise-sunset,europe,square,architecture,building",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

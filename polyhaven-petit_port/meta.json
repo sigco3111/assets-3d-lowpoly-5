@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Petit Port (HDRI)",
+  "file": "release:polyhaven-petit_port-v1/polyhaven-petit_port.zip",
+  "zip": "polyhaven-petit_port.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/petit_port",
+  "license": "CC0",
+  "author": "Alexander Scholten",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,natural light,harbour,harbor,crane,concrete",
+  "attr": "optional: Alexander Scholten (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

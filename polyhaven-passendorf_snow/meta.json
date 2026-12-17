@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Passendorf Snow (HDRI)",
+  "file": "release:polyhaven-passendorf_snow-v1/polyhaven-passendorf_snow.zip",
+  "zip": "polyhaven-passendorf_snow.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/passendorf_snow",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,snow,sun,winter,forest",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

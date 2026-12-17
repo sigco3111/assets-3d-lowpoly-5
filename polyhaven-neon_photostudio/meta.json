@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Neon Photostudio (HDRI)",
+  "file": "release:polyhaven-neon_photostudio-v1/polyhaven-neon_photostudio.zip",
+  "zip": "polyhaven-neon_photostudio.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/neon_photostudio",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,urban,indoor,medium contrast,fluorescent,window,wood,lamp",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

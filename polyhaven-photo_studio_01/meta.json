@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Photo Studio 01 (HDRI)",
+  "file": "release:polyhaven-photo_studio_01-v1/polyhaven-photo_studio_01.zip",
+  "zip": "polyhaven-photo_studio_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/photo_studio_01",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,indoor,studio,urban,lamp,photo,fluorescent,bed",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}
