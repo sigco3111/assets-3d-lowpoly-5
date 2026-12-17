@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Golden Bay (HDRI)",
+  "file": "release:polyhaven-golden_bay-v1/polyhaven-golden_bay.zip",
+  "zip": "polyhaven-golden_bay.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/golden_bay",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,night,urban,lamp,pier,river,bridge",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

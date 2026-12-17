@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Lapa (HDRI)",
+  "file": "release:polyhaven-lapa-v1/polyhaven-lapa.zip",
+  "zip": "polyhaven-lapa.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/lapa",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,medium contrast,thatch,couch,garden,plant",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

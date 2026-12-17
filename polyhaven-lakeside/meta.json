@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Lakeside (HDRI)",
+  "file": "release:polyhaven-lakeside-v1/polyhaven-lakeside.zip",
+  "zip": "polyhaven-lakeside.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/lakeside",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,morning-afternoon,sun,tree,lake,shore",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

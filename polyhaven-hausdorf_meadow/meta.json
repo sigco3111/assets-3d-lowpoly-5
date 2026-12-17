@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Hausdorf Meadow (HDRI)",
+  "file": "release:polyhaven-hausdorf_meadow-v1/polyhaven-hausdorf_meadow.zip",
+  "zip": "polyhaven-hausdorf_meadow.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/hausdorf_meadow",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,grass,field,autumn,bare trees",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

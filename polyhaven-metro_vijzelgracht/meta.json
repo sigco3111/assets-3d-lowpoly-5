@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Metro: Vijzelgracht (HDRI)",
+  "file": "release:polyhaven-metro_vijzelgracht-v1/polyhaven-metro_vijzelgracht.zip",
+  "zip": "polyhaven-metro_vijzelgracht.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/metro_vijzelgracht",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,artificial light,underground,metro,train,station",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

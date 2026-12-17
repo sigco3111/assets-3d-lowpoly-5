@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Kiara Interior (HDRI)",
+  "file": "release:polyhaven-kiara_interior-v1/polyhaven-kiara_interior.zip",
+  "zip": "polyhaven-kiara_interior.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/kiara_interior",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,sunrise-sunset,tile,table,fridge,window",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

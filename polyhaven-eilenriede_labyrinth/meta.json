@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Eilenriede Labyrinth (HDRI)",
+  "file": "release:polyhaven-eilenriede_labyrinth-v1/polyhaven-eilenriede_labyrinth.zip",
+  "zip": "polyhaven-eilenriede_labyrinth.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/eilenriede_labyrinth",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,overcast,tree,forest,maze,pattern",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Glasshouse Interior (HDRI)",
+  "file": "release:polyhaven-glasshouse_interior-v1/polyhaven-glasshouse_interior.zip",
+  "zip": "polyhaven-glasshouse_interior.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/glasshouse_interior",
+  "license": "CC0",
+  "author": "Dario Barresi",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,natural light,large windows,bed,kitchen,dining table",
+  "attr": "optional: Dario Barresi (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

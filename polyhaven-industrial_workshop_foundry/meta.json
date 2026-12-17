@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Industrial Workshop Foundry (HDRI)",
+  "file": "release:polyhaven-industrial_workshop_foundry-v1/polyhaven-industrial_workshop_foundry.zip",
+  "zip": "polyhaven-industrial_workshop_foundry.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/industrial_workshop_foundry",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,indoor,medium contrast,artificial light,industrial,warehouse,workshop,machine",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

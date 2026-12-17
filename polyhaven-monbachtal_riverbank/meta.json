@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Monbachtal Riverbank (HDRI)",
+  "file": "release:polyhaven-monbachtal_riverbank-v1/polyhaven-monbachtal_riverbank.zip",
+  "zip": "polyhaven-monbachtal_riverbank.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/monbachtal_riverbank",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,natural light,rock,tree,forest,river",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

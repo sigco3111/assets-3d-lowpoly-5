@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Hausdorf Clear Sky (HDRI)",
+  "file": "release:polyhaven-hausdorf_clear_sky-v1/polyhaven-hausdorf_clear_sky.zip",
+  "zip": "polyhaven-hausdorf_clear_sky.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/hausdorf_clear_sky",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,field,sun,grass,forest",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

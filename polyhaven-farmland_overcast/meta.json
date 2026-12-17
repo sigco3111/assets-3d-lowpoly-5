@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Farmland Overcast (HDRI)",
+  "file": "release:polyhaven-farmland_overcast-v1/polyhaven-farmland_overcast.zip",
+  "zip": "polyhaven-farmland_overcast.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/farmland_overcast",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,low contrast,natural light,field,farm,crop,path",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

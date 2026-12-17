@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Distribution Board (HDRI)",
+  "file": "release:polyhaven-distribution_board-v1/polyhaven-distribution_board.zip",
+  "zip": "polyhaven-distribution_board.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/distribution_board",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,natural light,urban,medium contrast,abandoned,industrial,factory,rust",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

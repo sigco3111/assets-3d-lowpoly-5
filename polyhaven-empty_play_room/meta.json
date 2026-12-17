@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Empty Play Room (HDRI)",
+  "file": "release:polyhaven-empty_play_room-v1/polyhaven-empty_play_room.zip",
+  "zip": "polyhaven-empty_play_room.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/empty_play_room",
+  "license": "CC0",
+  "author": "Greg Zaal, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,natural light,carpet,table tennis,curtain,fluorescent",
+  "attr": "optional: Greg Zaal, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

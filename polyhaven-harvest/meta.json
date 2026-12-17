@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Harvest (HDRI)",
+  "file": "release:polyhaven-harvest-v1/polyhaven-harvest.zip",
+  "zip": "polyhaven-harvest.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/harvest",
+  "license": "CC0",
+  "author": "Greg Zaal, Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,field,dry grass,farm,rural",
+  "attr": "optional: Greg Zaal, Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

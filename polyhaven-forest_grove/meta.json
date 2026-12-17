@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Forest Grove (HDRI)",
+  "file": "release:polyhaven-forest_grove-v1/polyhaven-forest_grove.zip",
+  "zip": "polyhaven-forest_grove.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/forest_grove",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,tree,forest,winter,dry",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

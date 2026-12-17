@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Cyclorama Hard Light (HDRI)",
+  "file": "release:polyhaven-cyclorama_hard_light-v1/polyhaven-cyclorama_hard_light.zip",
+  "zip": "polyhaven-cyclorama_hard_light.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/cyclorama_hard_light",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,studio,indoor,high contrast,studio,lamp,umbrella,white",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Misty Farm Road (HDRI)",
+  "file": "release:polyhaven-misty_farm_road-v1/polyhaven-misty_farm_road.zip",
+  "zip": "polyhaven-misty_farm_road.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/misty_farm_road",
+  "license": "CC0",
+  "author": "Alexander Scholten",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,farm,field,path,road",
+  "attr": "optional: Alexander Scholten (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

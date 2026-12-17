@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Dresden Moat (HDRI)",
+  "file": "release:polyhaven-dresden_moat-v1/polyhaven-dresden_moat.zip",
+  "zip": "polyhaven-dresden_moat.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/dresden_moat",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,overcast,tree,pond,lake,grass",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

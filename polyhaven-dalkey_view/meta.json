@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Dalkey View (HDRI)",
+  "file": "release:polyhaven-dalkey_view-v1/polyhaven-dalkey_view.zip",
+  "zip": "polyhaven-dalkey_view.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/dalkey_view",
+  "license": "CC0",
+  "author": "Savva Zakharov",
+  "tags": "3d,poly haven,cc0,hdri,low contrast,partly cloudy,overcast,ocean,water,coastal,view",
+  "attr": "optional: Savva Zakharov (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

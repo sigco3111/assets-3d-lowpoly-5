@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Learner Park (HDRI)",
+  "file": "release:polyhaven-learner_park-v1/polyhaven-learner_park.zip",
+  "zip": "polyhaven-learner_park.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/learner_park",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,urban,parking,road,roof",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Dark Autumn Forest (HDRI)",
+  "file": "release:polyhaven-dark_autumn_forest-v1/polyhaven-dark_autumn_forest.zip",
+  "zip": "polyhaven-dark_autumn_forest.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/dark_autumn_forest",
+  "license": "CC0",
+  "author": "Greg Zaal, Dimitrios Savva",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,tree,forest,path,autumn",
+  "attr": "optional: Greg Zaal, Dimitrios Savva (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

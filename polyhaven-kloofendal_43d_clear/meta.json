@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Kloofendal 43d Clear (HDRI)",
+  "file": "release:polyhaven-kloofendal_43d_clear-v1/polyhaven-kloofendal_43d_clear.zip",
+  "zip": "polyhaven-kloofendal_43d_clear.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/kloofendal_43d_clear",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,sun,grass,rock,hilltop",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

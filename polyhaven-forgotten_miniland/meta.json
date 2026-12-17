@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Forgotten Miniland (HDRI)",
+  "file": "release:polyhaven-forgotten_miniland-v1/polyhaven-forgotten_miniland.zip",
+  "zip": "polyhaven-forgotten_miniland.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/forgotten_miniland",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,sun,grass,concrete,hut",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Grasslands Sunset (HDRI)",
+  "file": "release:polyhaven-grasslands_sunset-v1/polyhaven-grasslands_sunset.zip",
+  "zip": "polyhaven-grasslands_sunset.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/grasslands_sunset",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,grass,field,sun",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

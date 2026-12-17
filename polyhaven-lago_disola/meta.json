@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Lago d'Isola (HDRI)",
+  "file": "release:polyhaven-lago_disola-v1/polyhaven-lago_disola.zip",
+  "zip": "polyhaven-lago_disola.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/lago_disola",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,sun,tree,forest,ice",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

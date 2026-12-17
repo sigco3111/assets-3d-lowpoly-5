@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Fish Hoek Beach (HDRI)",
+  "file": "release:polyhaven-fish_hoek_beach-v1/polyhaven-fish_hoek_beach.zip",
+  "zip": "polyhaven-fish_hoek_beach.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/fish_hoek_beach",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,beach,hill,ocean,water",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

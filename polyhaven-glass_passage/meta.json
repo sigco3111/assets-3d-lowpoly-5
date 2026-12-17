@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Glass Passage (HDRI)",
+  "file": "release:polyhaven-glass_passage-v1/polyhaven-glass_passage.zip",
+  "zip": "polyhaven-glass_passage.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/glass_passage",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,nature,urban,tunnel,plant,tree,lamp",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

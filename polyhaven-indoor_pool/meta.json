@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Indoor Pool (HDRI)",
+  "file": "release:polyhaven-indoor_pool-v1/polyhaven-indoor_pool.zip",
+  "zip": "polyhaven-indoor_pool.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/indoor_pool",
+  "license": "CC0",
+  "author": "Oliksiy Yakovlyev",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,low contrast,pool,water,lamp,chair",
+  "attr": "optional: Oliksiy Yakovlyev (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

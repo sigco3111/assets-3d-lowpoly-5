@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Meadow (HDRI)",
+  "file": "release:polyhaven-meadow-v1/polyhaven-meadow.zip",
+  "zip": "polyhaven-meadow.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/meadow",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,grass,tree,clearing,green",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

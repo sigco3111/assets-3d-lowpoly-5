@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Gear Store (HDRI)",
+  "file": "release:polyhaven-gear_store-v1/polyhaven-gear_store.zip",
+  "zip": "polyhaven-gear_store.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/gear_store",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,indoor,artificial light,urban,shelves,fluorescent,boxes,store",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

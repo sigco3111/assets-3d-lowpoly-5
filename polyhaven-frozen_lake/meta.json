@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Frozen Lake (HDRI)",
+  "file": "release:polyhaven-frozen_lake-v1/polyhaven-frozen_lake.zip",
+  "zip": "polyhaven-frozen_lake.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/frozen_lake",
+  "license": "CC0",
+  "author": "Alexander Scholten",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,tree,lake,railing,grass",
+  "attr": "optional: Alexander Scholten (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

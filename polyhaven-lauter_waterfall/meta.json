@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Lauter Waterfall (HDRI)",
+  "file": "release:polyhaven-lauter_waterfall-v1/polyhaven-lauter_waterfall.zip",
+  "zip": "polyhaven-lauter_waterfall.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/lauter_waterfall",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,low contrast,forest,river,dirt,root",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

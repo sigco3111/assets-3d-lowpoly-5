@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Ferndale Studio 11 (HDRI)",
+  "file": "release:polyhaven-ferndale_studio_11-v1/polyhaven-ferndale_studio_11.zip",
+  "zip": "polyhaven-ferndale_studio_11.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/ferndale_studio_11",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,studio,indoor,artificial light,photo,lamp,infinity,dark ceiling",
+  "attr": "optional: Dimitrios Savva, Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

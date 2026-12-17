@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven De Balie (HDRI)",
+  "file": "release:polyhaven-de_balie-v1/polyhaven-de_balie.zip",
+  "zip": "polyhaven-de_balie.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/de_balie",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,medium contrast,stair,banister,people,bcon",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

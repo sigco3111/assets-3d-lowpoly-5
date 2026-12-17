@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Dry Meadow (HDRI)",
+  "file": "release:polyhaven-dry_meadow-v1/polyhaven-dry_meadow.zip",
+  "zip": "polyhaven-dry_meadow.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/dry_meadow",
+  "license": "CC0",
+  "author": "Greg Zaal, Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,high contrast,outdoor,partly cloudy,dry grass,yellow,long grass,tree",
+  "attr": "optional: Greg Zaal, Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

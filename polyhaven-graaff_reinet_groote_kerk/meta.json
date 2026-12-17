@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Graaff Reinet Groote Kerk (HDRI)",
+  "file": "release:polyhaven-graaff_reinet_groote_kerk-v1/polyhaven-graaff_reinet_groote_kerk.zip",
+  "zip": "polyhaven-graaff_reinet_groote_kerk.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/graaff_reinet_groote_kerk",
+  "license": "CC0",
+  "author": "Dario Barresi",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,artificial light,church,religion,stained glass,altar",
+  "attr": "optional: Dario Barresi (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

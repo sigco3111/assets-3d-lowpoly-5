@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Epping Forest 01 (HDRI)",
+  "file": "release:polyhaven-epping_forest_01-v1/polyhaven-epping_forest_01.zip",
+  "zip": "polyhaven-epping_forest_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/epping_forest_01",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,midday,tree,canopy,park,lake",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

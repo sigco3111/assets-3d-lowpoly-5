@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Countrytrax Midday (HDRI)",
+  "file": "release:polyhaven-countrytrax_midday-v1/polyhaven-countrytrax_midday.zip",
+  "zip": "polyhaven-countrytrax_midday.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/countrytrax_midday",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,sun,tree,field,dry grass",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

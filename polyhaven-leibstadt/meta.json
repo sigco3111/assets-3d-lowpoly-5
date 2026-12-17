@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Leibstadt (HDRI)",
+  "file": "release:polyhaven-leibstadt-v1/polyhaven-leibstadt.zip",
+  "zip": "polyhaven-leibstadt.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/leibstadt",
+  "license": "CC0",
+  "author": "Adrian Kubasa",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,sunrise-sunset,road,autumn,asphalt,highway",
+  "attr": "optional: Adrian Kubasa (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Metro: Noord (HDRI)",
+  "file": "release:polyhaven-metro_noord-v1/polyhaven-metro_noord.zip",
+  "zip": "polyhaven-metro_noord.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/metro_noord",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,artificial light,train,metro,station,modern",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

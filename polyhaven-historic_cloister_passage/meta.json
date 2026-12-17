@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Historic Cloister Passage (HDRI)",
+  "file": "release:polyhaven-historic_cloister_passage-v1/polyhaven-historic_cloister_passage.zip",
+  "zip": "polyhaven-historic_cloister_passage.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/historic_cloister_passage",
+  "license": "CC0",
+  "author": "Elvis Posa",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,natural light,arched windows,sandstone,wooden door,gothic",
+  "attr": "optional: Elvis Posa (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

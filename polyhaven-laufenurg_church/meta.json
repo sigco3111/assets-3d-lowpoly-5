@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Laufenurg Church (HDRI)",
+  "file": "release:polyhaven-laufenurg_church-v1/polyhaven-laufenurg_church.zip",
+  "zip": "polyhaven-laufenurg_church.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/laufenurg_church",
+  "license": "CC0",
+  "author": "Adrian Kubasa",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,night,city,church,town,europe",
+  "attr": "optional: Adrian Kubasa (Poly Haven)",
+  "date": "2026-12-17",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}
