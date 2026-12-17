@@ -1,0 +1,14 @@
+{
+  "name": "3d chess pieces",
+  "file": "oga-3d-chess-pieces/oga-3d-chess-pieces.zip",
+  "zip": "oga-3d-chess-pieces.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/3d-chess-pieces",
+  "license": "CC0",
+  "author": "tunakron",
+  "tags": "3d,opengameart,cc0,low poly,chess,blender,gltf,board game",
+  "attr": "optional: tunakron (OpenGameArt)",
+  "date": "2026-12-17",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

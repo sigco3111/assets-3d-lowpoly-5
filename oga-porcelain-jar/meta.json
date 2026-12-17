@@ -1,0 +1,14 @@
+{
+  "name": "Porcelain Jar",
+  "file": "release:oga-porcelain-jar-v1/oga-porcelain-jar.zip",
+  "zip": "oga-porcelain-jar.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/porcelain-jar",
+  "license": "CC0",
+  "author": "CharlExMachina",
+  "tags": "3d,opengameart,cc0,jar,porcelain,high poly,low poly",
+  "attr": "optional: CharlExMachina (OpenGameArt)",
+  "date": "2026-12-17",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
