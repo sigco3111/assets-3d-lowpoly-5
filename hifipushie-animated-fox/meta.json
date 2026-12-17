@@ -1,0 +1,13 @@
+{
+  "name": "hifipushie 리깅 여우 (걷기·달리기)",
+  "url": "https://github.com/sigco3111/hifipushie-skill",
+  "zip": "hifipushie-animated-fox.zip",
+  "file": "hifipushie-animated-fox/hifipushie-animated-fox.zip",
+  "preview": "preview.png",
+  "tags": "fox,animal,quadruped,creature,rigged,animated,glb,여우,동물",
+  "author": "Joe Leaver (원본) / sigco3111 (파생 모델)",
+  "license": "MIT",
+  "attr": "Joe Leaver 저작권 및 MIT 전문 보존 (ZIP 동봉)",
+  "date": "2026-12-17",
+  "notes": "GLB 1개; 18,000 삼각형. 4족 리그 및 제자리 걷기·달리기. hifipushie MIT 예제의 눈·리그·동작을 수정한 파생물."
+}
