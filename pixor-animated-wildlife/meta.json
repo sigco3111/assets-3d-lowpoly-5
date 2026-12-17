@@ -1,0 +1,14 @@
+{
+  "name": "픽소르 애니메이션 야생동물 3종 (나비·까마귀·독수리)",
+  "repo": "assets-3d-lowpoly-5",
+  "file": "pixor-animated-wildlife/pixor-animated-wildlife.zip",
+  "zip": "pixor-animated-wildlife.zip",
+  "preview": "preview.png",
+  "url": "https://github.com/sigco3111/arboretum/tree/45da89697e051802e06cd74d505bc7f583d8fc5e/public/models",
+  "license": "CC0",
+  "author": "Pixor Library",
+  "attr": "출처 표기는 선택: Pixor Library (pixor.art)",
+  "tags": "3d,glb,animated,butterfly,crow,eagle,wildlife,animal,수목원,픽소르",
+  "notes": "GLB 3개. Pixor 원본 바이트 일치 및 GLB별 애니메이션 1개 확인.",
+  "date": "2026-12-17"
+}
