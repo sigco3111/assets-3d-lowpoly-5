@@ -1,0 +1,14 @@
+{
+  "name": "로우 선 클래식 쿠페 (GLB)",
+  "repo": "assets-3d-lowpoly-5",
+  "file": "low-sun-coupe/low-sun-coupe.zip",
+  "zip": "low-sun-coupe.zip",
+  "preview": "preview.png",
+  "url": "https://github.com/lovisdotio/low-sun/blob/c990a08d44588e50762b73651fd08497a9c27fd8/car/coupe.glb",
+  "license": "MIT",
+  "author": "Lovis Odin",
+  "attr": "Copyright (c) 2026 Lovis Odin 및 MIT 전문 보존",
+  "tags": "3d,glb,vehicle,car,coupe,자동차,클래식,로우 선",
+  "notes": "원작의 차량 GLB 1개(텍스처 외부 참조 없음). 충돌 변형과 주행 동작은 포함하지 않음.",
+  "date": "2026-12-17"
+}
