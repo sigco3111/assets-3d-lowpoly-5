@@ -1,0 +1,14 @@
+{
+  "name": "Simple 3d Dagger",
+  "file": "release:oga-simple-3d-dagger-v1/oga-simple-3d-dagger.zip",
+  "zip": "oga-simple-3d-dagger.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/simple-3d-dagger",
+  "license": "CC0",
+  "author": "daniloMattos",
+  "tags": "3d,opengameart,cc0,blender,dagger,RPG,fbx,handpainted",
+  "attr": "optional: daniloMattos (OpenGameArt)",
+  "date": "2026-12-17",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Canyon Terrain Asset",
+  "file": "release:oga-canyon-terrain-asset-v1/oga-canyon-terrain-asset.zip",
+  "zip": "oga-canyon-terrain-asset.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/canyon-terrain-asset",
+  "license": "CC0",
+  "author": "loafbrr_1",
+  "tags": "3d,opengameart,cc0,canyon,Terrain,environment",
+  "attr": "optional: loafbrr_1 (OpenGameArt)",
+  "date": "2026-12-17",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

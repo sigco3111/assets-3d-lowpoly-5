@@ -1,0 +1,14 @@
+{
+  "name": "Free Scanned 3D Models",
+  "file": "release:oga-free-scanned-3d-models-v1/oga-free-scanned-3d-models.zip",
+  "zip": "oga-free-scanned-3d-models.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/free-scanned-3d-models",
+  "license": "CC0",
+  "author": "ShareTextures",
+  "tags": "3d,opengameart,cc0,photogrammetry",
+  "attr": "optional: ShareTextures (OpenGameArt)",
+  "date": "2026-12-17",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
