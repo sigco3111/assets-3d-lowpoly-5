@@ -1,0 +1,14 @@
+{
+  "name": "small voxel tower defense asset pack",
+  "file": "oga-small-voxel-tower-defense-asset-pack/oga-small-voxel-tower-defense-asset-pack.zip",
+  "zip": "oga-small-voxel-tower-defense-asset-pack.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/small-voxel-tower-defense-asset-pack",
+  "license": "CC0",
+  "author": "Tim Rockk",
+  "tags": "3d,opengameart,cc0,MagicaVoxel,tower defence,tower defense,Canon,turret",
+  "attr": "optional: Tim Rockk (OpenGameArt)",
+  "date": "2026-12-18",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
