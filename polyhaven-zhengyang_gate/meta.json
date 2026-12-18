@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Zhengyang Gate (HDRI)",
+  "file": "release:polyhaven-zhengyang_gate-v1/polyhaven-zhengyang_gate.zip",
+  "zip": "polyhaven-zhengyang_gate.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/zhengyang_gate",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,morning-afternoon,sun,china,building,architecture",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven White Studio 04 (HDRI)",
+  "file": "release:polyhaven-white_studio_04-v1/polyhaven-white_studio_04.zip",
+  "zip": "polyhaven-white_studio_04.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/white_studio_04",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,studio,indoor,artificial light,lamp,white,photo,infinity",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

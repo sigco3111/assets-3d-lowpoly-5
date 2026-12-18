@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Treetop Balcony (HDRI)",
+  "file": "release:polyhaven-treetop_balcony-v1/polyhaven-treetop_balcony.zip",
+  "zip": "polyhaven-treetop_balcony.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/treetop_balcony",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,low contrast,sunrise-sunset,outdoor,forest,view,balcony,terrace",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

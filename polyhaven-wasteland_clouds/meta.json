@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Wasteland Clouds (HDRI)",
+  "file": "release:polyhaven-wasteland_clouds-v1/polyhaven-wasteland_clouds.zip",
+  "zip": "polyhaven-wasteland_clouds.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/wasteland_clouds",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,sun,grass,field",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

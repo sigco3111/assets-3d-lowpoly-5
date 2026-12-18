@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Vintage Measuring Lab (HDRI)",
+  "file": "release:polyhaven-vintage_measuring_lab-v1/polyhaven-vintage_measuring_lab.zip",
+  "zip": "polyhaven-vintage_measuring_lab.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/vintage_measuring_lab",
+  "license": "CC0",
+  "author": "Oliksiy Yakovlyev",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,medium contrast,machine,industrial,workshop,laboratory",
+  "attr": "optional: Oliksiy Yakovlyev (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

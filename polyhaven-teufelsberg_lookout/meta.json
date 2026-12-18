@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Teufelsberg Lookout (HDRI)",
+  "file": "release:polyhaven-teufelsberg_lookout-v1/polyhaven-teufelsberg_lookout.zip",
+  "zip": "polyhaven-teufelsberg_lookout.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/teufelsberg_lookout",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,morning-afternoon,graffiti,abandoned,art,pallet",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Xanderklinge (HDRI)",
+  "file": "release:polyhaven-xanderklinge-v1/polyhaven-xanderklinge.zip",
+  "zip": "polyhaven-xanderklinge.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/xanderklinge",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,midday,tree,rock,river,log",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

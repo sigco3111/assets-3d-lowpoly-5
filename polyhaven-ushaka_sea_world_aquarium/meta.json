@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Ushaka Sea World Aquarium (HDRI)",
+  "file": "release:polyhaven-ushaka_sea_world_aquarium-v1/polyhaven-ushaka_sea_world_aquarium.zip",
+  "zip": "polyhaven-ushaka_sea_world_aquarium.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/ushaka_sea_world_aquarium",
+  "license": "CC0",
+  "author": "Dario Barresi, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,artificial light,aquarium,water,window,tank",
+  "attr": "optional: Dario Barresi, Jarod Guest (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

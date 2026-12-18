@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Versveldpas (HDRI)",
+  "file": "release:polyhaven-versveldpas-v1/polyhaven-versveldpas.zip",
+  "zip": "polyhaven-versveldpas.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/versveldpas",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,road,sun,view,vista",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

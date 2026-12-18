@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Sunny Country Road (HDRI)",
+  "file": "release:polyhaven-sunny_country_road-v1/polyhaven-sunny_country_road.zip",
+  "zip": "polyhaven-sunny_country_road.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/sunny_country_road",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,grass,sun,field,road",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

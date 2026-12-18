@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Studio Small 09 (HDRI)",
+  "file": "release:polyhaven-studio_small_09-v1/polyhaven-studio_small_09.zip",
+  "zip": "polyhaven-studio_small_09.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/studio_small_09",
+  "license": "CC0",
+  "author": "Sergej Majboroda",
+  "tags": "3d,poly haven,cc0,hdri,medium contrast,indoor,urban,umbrella,softbox,infinity,lamp",
+  "attr": "optional: Sergej Majboroda (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

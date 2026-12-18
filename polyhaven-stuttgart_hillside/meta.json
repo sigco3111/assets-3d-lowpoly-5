@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Stuttgart Hillside (HDRI)",
+  "file": "release:polyhaven-stuttgart_hillside-v1/polyhaven-stuttgart_hillside.zip",
+  "zip": "polyhaven-stuttgart_hillside.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/stuttgart_hillside",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,natural light,grass,hill,view,autumn",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

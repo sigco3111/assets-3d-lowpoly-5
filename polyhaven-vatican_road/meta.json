@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Vatican Road (HDRI)",
+  "file": "release:polyhaven-vatican_road-v1/polyhaven-vatican_road.zip",
+  "zip": "polyhaven-vatican_road.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/vatican_road",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,sunrise-sunset,road,building,architecture,europe",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

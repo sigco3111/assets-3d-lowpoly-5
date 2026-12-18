@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Teatro Massimo (HDRI)",
+  "file": "release:polyhaven-teatro_massimo-v1/polyhaven-teatro_massimo.zip",
+  "zip": "polyhaven-teatro_massimo.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/teatro_massimo",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,sunrise-sunset,europe,square,architecture",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

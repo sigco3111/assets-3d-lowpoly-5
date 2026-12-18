@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Tiber 2 (HDRI)",
+  "file": "release:polyhaven-tiber_2-v1/polyhaven-tiber_2.zip",
+  "zip": "polyhaven-tiber_2.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/tiber_2",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,morning-afternoon,tree,river,rome,europe",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

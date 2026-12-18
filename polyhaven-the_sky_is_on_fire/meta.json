@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven The Sky Is On Fire (HDRI)",
+  "file": "release:polyhaven-the_sky_is_on_fire-v1/polyhaven-the_sky_is_on_fire.zip",
+  "zip": "polyhaven-the_sky_is_on_fire.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/the_sky_is_on_fire",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,urban,twilight,rail,promenade,path",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

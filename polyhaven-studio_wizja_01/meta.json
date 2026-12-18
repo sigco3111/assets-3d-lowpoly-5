@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Studio Wizja 01 (HDRI)",
+  "file": "release:polyhaven-studio_wizja_01-v1/polyhaven-studio_wizja_01.zip",
+  "zip": "polyhaven-studio_wizja_01.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/studio_wizja_01",
+  "license": "CC0",
+  "author": "Grzegorz Wronkowski",
+  "tags": "3d,poly haven,cc0,hdri,studio,artificial light,urban,photo,infinity,white,lamp",
+  "attr": "optional: Grzegorz Wronkowski (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

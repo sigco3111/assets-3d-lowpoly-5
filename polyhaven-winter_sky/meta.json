@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Winter Sky (HDRI)",
+  "file": "release:polyhaven-winter_sky-v1/polyhaven-winter_sky.zip",
+  "zip": "polyhaven-winter_sky.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/winter_sky",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,sun,tree,dam,lake",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

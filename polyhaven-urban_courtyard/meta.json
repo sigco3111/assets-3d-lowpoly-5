@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Urban Courtyard (HDRI)",
+  "file": "release:polyhaven-urban_courtyard-v1/polyhaven-urban_courtyard.zip",
+  "zip": "polyhaven-urban_courtyard.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/urban_courtyard",
+  "license": "CC0",
+  "author": "Greg Zaal, Rico Cilliers",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,urban,morning-afternoon,building,path,bank,statue",
+  "attr": "optional: Greg Zaal, Rico Cilliers (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

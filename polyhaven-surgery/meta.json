@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Surgery (HDRI)",
+  "file": "release:polyhaven-surgery-v1/polyhaven-surgery.zip",
+  "zip": "polyhaven-surgery.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/surgery",
+  "license": "CC0",
+  "author": "Oliksiy Yakovlyev",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,medium contrast,bed,table,hospital,lamp",
+  "attr": "optional: Oliksiy Yakovlyev (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

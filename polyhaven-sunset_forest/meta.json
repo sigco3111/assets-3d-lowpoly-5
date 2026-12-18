@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Sunset Forest (HDRI)",
+  "file": "release:polyhaven-sunset_forest-v1/polyhaven-sunset_forest.zip",
+  "zip": "polyhaven-sunset_forest.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/sunset_forest",
+  "license": "CC0",
+  "author": "Andreas Mischok",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,sunrise-sunset,tree,forest,path,summer",
+  "attr": "optional: Andreas Mischok (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

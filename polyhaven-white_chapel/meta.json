@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven White Chapel (HDRI)",
+  "file": "release:polyhaven-white_chapel-v1/polyhaven-white_chapel.zip",
+  "zip": "polyhaven-white_chapel.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/white_chapel",
+  "license": "CC0",
+  "author": "Jenelle van Heerden",
+  "tags": "3d,poly haven,cc0,hdri,indoor,urban,natural light,church,wedding,thatch,vaulted ceiling",
+  "attr": "optional: Jenelle van Heerden (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

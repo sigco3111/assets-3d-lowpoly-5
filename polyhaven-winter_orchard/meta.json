@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Winter Orchard (HDRI)",
+  "file": "release:polyhaven-winter_orchard-v1/polyhaven-winter_orchard.zip",
+  "zip": "polyhaven-winter_orchard.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/winter_orchard",
+  "license": "CC0",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "tags": "3d,poly haven,cc0,hdri,natural light,outdoor,nature,tree,grass,farm",
+  "attr": "optional: Dimitrios Savva, Jarod Guest (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

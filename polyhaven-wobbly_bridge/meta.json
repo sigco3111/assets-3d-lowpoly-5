@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Wobbly Bridge (HDRI)",
+  "file": "release:polyhaven-wobbly_bridge-v1/polyhaven-wobbly_bridge.zip",
+  "zip": "polyhaven-wobbly_bridge.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/wobbly_bridge",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,nature,clear,tree,bridge,river,rope",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

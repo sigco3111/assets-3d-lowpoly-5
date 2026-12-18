@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Sundowner Overlook (HDRI)",
+  "file": "release:polyhaven-sundowner_overlook-v1/polyhaven-sundowner_overlook.zip",
+  "zip": "polyhaven-sundowner_overlook.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/sundowner_overlook",
+  "license": "CC0",
+  "author": "Dario Barresi",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,natural light,nature,sun,grass,hilltop,ocean",
+  "attr": "optional: Dario Barresi (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

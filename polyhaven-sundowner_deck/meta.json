@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Sundowner Deck (HDRI)",
+  "file": "release:polyhaven-sundowner_deck-v1/polyhaven-sundowner_deck.zip",
+  "zip": "polyhaven-sundowner_deck.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/sundowner_deck",
+  "license": "CC0",
+  "author": "Dario Barresi",
+  "tags": "3d,poly haven,cc0,hdri,indoor,outdoor,natural light,patio,restaurant,table,chair",
+  "attr": "optional: Dario Barresi (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}

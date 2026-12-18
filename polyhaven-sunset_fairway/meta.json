@@ -1,0 +1,14 @@
+{
+  "name": "Poly Haven Sunset Fairway (HDRI)",
+  "file": "release:polyhaven-sunset_fairway-v1/polyhaven-sunset_fairway.zip",
+  "zip": "polyhaven-sunset_fairway.zip",
+  "preview": "preview.png",
+  "url": "https://polyhaven.com/a/sunset_fairway",
+  "license": "CC0",
+  "author": "Greg Zaal",
+  "tags": "3d,poly haven,cc0,hdri,outdoor,skies,nature,golf,grass,tree,pond",
+  "attr": "optional: Greg Zaal (Poly Haven)",
+  "date": "2026-12-18",
+  "notes": "Poly Haven CC0 hdri (1k). Source page states CC0.",
+  "kind": "pack"
+}
