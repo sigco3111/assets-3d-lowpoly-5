@@ -1,0 +1,14 @@
+{
+  "name": "Ethernet switch",
+  "file": "oga-ethernet-switch/oga-ethernet-switch.zip",
+  "zip": "oga-ethernet-switch.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/ethernet-switch",
+  "license": "CC0",
+  "author": "DREAM_SEARCH_REPEAT",
+  "tags": "3d,opengameart,cc0,internet,computer,blender",
+  "attr": "optional: DREAM_SEARCH_REPEAT (OpenGameArt)",
+  "date": "2026-12-22",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

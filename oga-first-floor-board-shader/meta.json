@@ -1,0 +1,14 @@
+{
+  "name": "First Floor Board Shader",
+  "file": "oga-first-floor-board-shader/oga-first-floor-board-shader.zip",
+  "zip": "oga-first-floor-board-shader.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/first-floor-board-shader",
+  "license": "CC0",
+  "author": "pjhanzlik",
+  "tags": "3d,opengameart,cc0,floor,shader",
+  "attr": "optional: pjhanzlik (OpenGameArt)",
+  "date": "2026-12-22",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

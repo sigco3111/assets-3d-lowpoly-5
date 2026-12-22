@@ -1,0 +1,4 @@
+Source: https://opengameart.org/content/mound-generator
+Author: pjhanzlik
+License: CC0 (stated on the source page)
+Retrieved: 2026-12-22

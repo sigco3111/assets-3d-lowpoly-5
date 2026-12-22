@@ -1,0 +1,14 @@
+{
+  "name": "Mound Generator",
+  "file": "oga-mound-generator/oga-mound-generator.zip",
+  "zip": "oga-mound-generator.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/mound-generator",
+  "license": "CC0",
+  "author": "pjhanzlik",
+  "tags": "3d,opengameart,cc0,blender,Mound",
+  "attr": "optional: pjhanzlik (OpenGameArt)",
+  "date": "2026-12-22",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
