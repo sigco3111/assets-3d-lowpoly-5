@@ -1,0 +1,14 @@
+{
+  "name": "inventory items",
+  "file": "release:oga-inventory-items-v1/oga-inventory-items.zip",
+  "zip": "oga-inventory-items.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/inventory-items",
+  "license": "CC0",
+  "author": "sandsound",
+  "tags": "3d,opengameart,cc0,food,tools,weapons",
+  "attr": "optional: sandsound (OpenGameArt)",
+  "date": "2026-12-23",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
