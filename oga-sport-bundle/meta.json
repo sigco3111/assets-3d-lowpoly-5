@@ -1,0 +1,14 @@
+{
+  "name": "Sport Bundle",
+  "file": "oga-sport-bundle/oga-sport-bundle.zip",
+  "zip": "oga-sport-bundle.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/sport-bundle",
+  "license": "CC0",
+  "author": "ks_gameassets",
+  "tags": "3d,opengameart,cc0,graphics,blend,fbx,Basketball,football",
+  "attr": "optional: ks_gameassets (OpenGameArt)",
+  "date": "2026-12-23",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

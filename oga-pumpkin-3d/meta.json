@@ -1,0 +1,14 @@
+{
+  "name": "Pumpkin 3D",
+  "file": "oga-pumpkin-3d/oga-pumpkin-3d.zip",
+  "zip": "oga-pumpkin-3d.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/pumpkin-3d",
+  "license": "CC0",
+  "author": "GGBotNet",
+  "tags": "3d,opengameart,cc0,low poly,low-poly,blender,psx,ps1",
+  "attr": "optional: GGBotNet (OpenGameArt)",
+  "date": "2026-12-23",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

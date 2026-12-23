@@ -1,0 +1,14 @@
+{
+  "name": "Dungeon Builder Tile Set",
+  "file": "release:oga-dungeon-builder-tile-set-v1/oga-dungeon-builder-tile-set.zip",
+  "zip": "oga-dungeon-builder-tile-set.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/dungeon-builder-tile-set",
+  "license": "CC0",
+  "author": "loafbrr_1",
+  "tags": "3d,opengameart,cc0,dungeon,tileset,gridmap,sword,box",
+  "attr": "optional: loafbrr_1 (OpenGameArt)",
+  "date": "2026-12-23",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

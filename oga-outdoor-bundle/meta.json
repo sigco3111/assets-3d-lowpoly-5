@@ -1,0 +1,14 @@
+{
+  "name": "Outdoor Bundle",
+  "file": "release:oga-outdoor-bundle-v1/oga-outdoor-bundle.zip",
+  "zip": "oga-outdoor-bundle.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/outdoor-bundle",
+  "license": "CC0",
+  "author": "ks_gameassets",
+  "tags": "3d,opengameart,cc0,graphics,blend,fbx,flats,hills",
+  "attr": "optional: ks_gameassets (OpenGameArt)",
+  "date": "2026-12-23",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
