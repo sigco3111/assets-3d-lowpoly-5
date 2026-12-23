@@ -1,0 +1,13 @@
+{
+  "name": "러스트윈드 해저·잠수 장비 3D 모델 77종",
+  "url": "https://github.com/Yusufkuscu/rustwind-last-tide",
+  "author": "The RUSTWIND author (Yusufkuscu)",
+  "zip": "rustwind-seabed-models.zip",
+  "file": "rustwind-seabed-models/rustwind-seabed-models.zip",
+  "preview": "preview.png",
+  "tags": "rustwind,glb,3d,underwater,seabed,coral,shipwreck,vehicle,deep-sea,해저,잠수,산호,난파선,오토바이",
+  "license": "MIT",
+  "attr": "The RUSTWIND author 저작권 및 MIT 허가문 보존 (ZIP 동봉)",
+  "date": "2026-12-24",
+  "notes": "Blender 스크립트로 만든 원본 GLB 77개. 산호·해양생물·난파선·잠수 장비·탈것. 전체 메시 삼각형 878,061개 (인스턴스 제외); 모바일에서는 개별 파일을 골라 최적화 권장. Blyth AI 음원·로고 제외."
+}
