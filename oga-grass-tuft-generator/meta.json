@@ -1,0 +1,14 @@
+{
+  "name": "Grass Tuft Generator",
+  "file": "oga-grass-tuft-generator/oga-grass-tuft-generator.zip",
+  "zip": "oga-grass-tuft-generator.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/grass-tuft-generator",
+  "license": "CC0",
+  "author": "pjhanzlik",
+  "tags": "3d,opengameart,cc0,grass",
+  "attr": "optional: pjhanzlik (OpenGameArt)",
+  "date": "2026-12-23",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

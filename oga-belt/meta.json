@@ -1,0 +1,14 @@
+{
+  "name": "belt",
+  "file": "release:oga-belt-v1/oga-belt.zip",
+  "zip": "oga-belt.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/belt",
+  "license": "CC0",
+  "author": "Paul Wortmann",
+  "tags": "3d,opengameart,cc0,belt",
+  "attr": "optional: Paul Wortmann (OpenGameArt)",
+  "date": "2026-12-23",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
