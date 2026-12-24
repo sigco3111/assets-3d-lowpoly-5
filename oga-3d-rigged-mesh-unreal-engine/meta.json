@@ -1,0 +1,14 @@
+{
+  "name": "3D Rigged Mesh (Unreal engine)",
+  "file": "oga-3d-rigged-mesh-unreal-engine/oga-3d-rigged-mesh-unreal-engine.zip",
+  "zip": "oga-3d-rigged-mesh-unreal-engine.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/3d-rigged-mesh-unreal-engine",
+  "license": "CC0",
+  "author": "Derpysphere",
+  "tags": "3d,opengameart,cc0,rigged,mesh,red,blue,animations",
+  "attr": "optional: Derpysphere (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

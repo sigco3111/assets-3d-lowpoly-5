@@ -1,0 +1,14 @@
+{
+  "name": "cases",
+  "file": "release:oga-cases-v1/oga-cases.zip",
+  "zip": "oga-cases.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/cases",
+  "license": "CC0",
+  "author": "loafbrr_1",
+  "tags": "3d,opengameart,cc0,suitcase,briefcase",
+  "attr": "optional: loafbrr_1 (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
