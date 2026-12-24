@@ -1,0 +1,14 @@
+{
+  "name": "3D potion",
+  "file": "release:oga-3d-potion-v1/oga-3d-potion.zip",
+  "zip": "oga-3d-potion.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/3d-potion",
+  "license": "CC0",
+  "author": "Dellamarque",
+  "tags": "3d,opengameart,cc0,health potion",
+  "attr": "optional: Dellamarque (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

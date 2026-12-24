@@ -1,0 +1,14 @@
+{
+  "name": "Viking helm",
+  "file": "oga-viking-helm/oga-viking-helm.zip",
+  "zip": "oga-viking-helm.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/viking-helm",
+  "license": "CC0",
+  "author": "tbbk",
+  "tags": "3d,opengameart,cc0,Helm,viking",
+  "attr": "optional: tbbk (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

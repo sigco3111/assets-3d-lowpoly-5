@@ -1,0 +1,14 @@
+{
+  "name": "Checkers Board",
+  "file": "oga-checkers-board/oga-checkers-board.zip",
+  "zip": "oga-checkers-board.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/checkers-board",
+  "license": "CC0",
+  "author": "AV Reference",
+  "tags": "3d,opengameart,cc0,board,Puzzle,checkers,blender",
+  "attr": "optional: AV Reference (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

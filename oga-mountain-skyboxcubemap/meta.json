@@ -1,0 +1,14 @@
+{
+  "name": "Mountain Skybox/Cubemap",
+  "file": "release:oga-mountain-skyboxcubemap-v1/oga-mountain-skyboxcubemap.zip",
+  "zip": "oga-mountain-skyboxcubemap.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/mountain-skyboxcubemap",
+  "license": "CC0",
+  "author": "ursacascadia",
+  "tags": "3d,opengameart,cc0,mountain,moon,night,skybox,cubemap",
+  "attr": "optional: ursacascadia (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
