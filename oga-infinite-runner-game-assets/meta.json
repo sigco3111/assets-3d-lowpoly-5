@@ -1,0 +1,14 @@
+{
+  "name": "Infinite runner game assets",
+  "file": "oga-infinite-runner-game-assets/oga-infinite-runner-game-assets.zip",
+  "zip": "oga-infinite-runner-game-assets.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/infinite-runner-game-assets",
+  "license": "CC0",
+  "author": "VSG",
+  "tags": "3d,opengameart,cc0,infinite runner,realtime,blender,animated",
+  "attr": "optional: VSG (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

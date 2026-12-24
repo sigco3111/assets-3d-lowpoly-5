@@ -1,0 +1,14 @@
+{
+  "name": "forest monster gibs",
+  "file": "release:oga-forest-monster-gibs-v1/oga-forest-monster-gibs.zip",
+  "zip": "oga-forest-monster-gibs.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/forest-monster-gibs",
+  "license": "CC0",
+  "author": "Paul Wortmann",
+  "tags": "3d,opengameart,cc0,forest monster,gib,gibs,debris,corpse",
+  "attr": "optional: Paul Wortmann (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

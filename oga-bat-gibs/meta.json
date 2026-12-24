@@ -1,0 +1,14 @@
+{
+  "name": "bat gibs",
+  "file": "oga-bat-gibs/oga-bat-gibs.zip",
+  "zip": "oga-bat-gibs.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/bat-gibs",
+  "license": "CC0",
+  "author": "Paul Wortmann",
+  "tags": "3d,opengameart,cc0,blood,gibs,bat,corpse,debris",
+  "attr": "optional: Paul Wortmann (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

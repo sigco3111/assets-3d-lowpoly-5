@@ -1,0 +1,14 @@
+{
+  "name": "bug gibs",
+  "file": "oga-bug-gibs/oga-bug-gibs.zip",
+  "zip": "oga-bug-gibs.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/bug-gibs",
+  "license": "CC0",
+  "author": "Paul Wortmann",
+  "tags": "3d,opengameart,cc0,bug,gib,gibs,debris,corpse",
+  "attr": "optional: Paul Wortmann (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

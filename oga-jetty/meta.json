@@ -1,0 +1,14 @@
+{
+  "name": "Jetty",
+  "file": "oga-jetty/oga-jetty.zip",
+  "zip": "oga-jetty.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/jetty",
+  "license": "CC0",
+  "author": "Cheb Gonaz",
+  "tags": "3d,opengameart,cc0,jetty,wharf,boat,sea,water",
+  "attr": "optional: Cheb Gonaz (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

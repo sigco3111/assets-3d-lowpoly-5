@@ -1,0 +1,14 @@
+{
+  "name": "Runes 3D",
+  "file": "release:oga-runes-3d-v1/oga-runes-3d.zip",
+  "zip": "oga-runes-3d.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/runes-3d",
+  "license": "CC0",
+  "author": "Paul Wortmann",
+  "tags": "3d,opengameart,cc0,runes,ancient runes,RuneStones",
+  "attr": "optional: Paul Wortmann (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Tabletop Dice",
+  "file": "release:oga-tabletop-dice-v1/oga-tabletop-dice.zip",
+  "zip": "oga-tabletop-dice.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/tabletop-dice",
+  "license": "CC0",
+  "author": "Miltage",
+  "tags": "3d,opengameart,cc0,tabletop,Dice,d20,d12,d10",
+  "attr": "optional: Miltage (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

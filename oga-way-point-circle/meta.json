@@ -1,0 +1,14 @@
+{
+  "name": "way-point circle",
+  "file": "oga-way-point-circle/oga-way-point-circle.zip",
+  "zip": "oga-way-point-circle.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/way-point-circle",
+  "license": "CC0",
+  "author": "Paul Wortmann",
+  "tags": "3d,opengameart,cc0,waypoint,circle,warp,Portal,teleport",
+  "attr": "optional: Paul Wortmann (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

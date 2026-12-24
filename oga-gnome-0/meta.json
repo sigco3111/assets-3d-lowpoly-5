@@ -1,0 +1,14 @@
+{
+  "name": "Gnome",
+  "file": "release:oga-gnome-0-v1/oga-gnome-0.zip",
+  "zip": "oga-gnome-0.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/gnome-0",
+  "license": "CC0",
+  "author": "Cheb Gonaz",
+  "tags": "3d,opengameart,cc0,gnome,halfling,Hobbit",
+  "attr": "optional: Cheb Gonaz (OpenGameArt)",
+  "date": "2026-12-24",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
