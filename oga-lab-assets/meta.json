@@ -1,0 +1,14 @@
+{
+  "name": "Lab Assets",
+  "file": "release:oga-lab-assets-v1/oga-lab-assets.zip",
+  "zip": "oga-lab-assets.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/lab-assets",
+  "license": "CC0",
+  "author": "MilkAndBanana",
+  "tags": "3d,opengameart,cc0,low poly,lab,science,fbx,glb",
+  "attr": "optional: MilkAndBanana (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

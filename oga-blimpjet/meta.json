@@ -1,0 +1,14 @@
+{
+  "name": "BlimpJet",
+  "file": "oga-blimpjet/oga-blimpjet.zip",
+  "zip": "oga-blimpjet.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/blimpjet",
+  "license": "CC0",
+  "author": "Jerd",
+  "tags": "3d,opengameart,cc0,ship,pixel,blimp",
+  "attr": "optional: Jerd (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

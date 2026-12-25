@@ -1,0 +1,14 @@
+{
+  "name": "3D torch",
+  "file": "oga-3d-torch/oga-3d-torch.zip",
+  "zip": "oga-3d-torch.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/3d-torch",
+  "license": "CC0",
+  "author": "inog",
+  "tags": "3d,opengameart,cc0,torch,tool,explore,light,medieval",
+  "attr": "optional: inog (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

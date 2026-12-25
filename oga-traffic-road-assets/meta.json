@@ -1,0 +1,14 @@
+{
+  "name": "Traffic Road Assets",
+  "file": "release:oga-traffic-road-assets-v1/oga-traffic-road-assets.zip",
+  "zip": "oga-traffic-road-assets.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/traffic-road-assets",
+  "license": "CC0",
+  "author": "MilkAndBanana",
+  "tags": "3d,opengameart,cc0,Low Poly Model",
+  "attr": "optional: MilkAndBanana (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
