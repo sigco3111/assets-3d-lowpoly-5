@@ -1,0 +1,14 @@
+{
+  "name": "Household Containers",
+  "file": "release:oga-household-containers-v1/oga-household-containers.zip",
+  "zip": "oga-household-containers.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/household-containers",
+  "license": "CC0",
+  "author": "RayB2",
+  "tags": "3d,opengameart,cc0,containers,household,bottles,cups,vases",
+  "attr": "optional: RayB2 (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

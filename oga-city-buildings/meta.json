@@ -1,0 +1,14 @@
+{
+  "name": "City Buildings",
+  "file": "release:oga-city-buildings-v1/oga-city-buildings.zip",
+  "zip": "oga-city-buildings.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/city-buildings",
+  "license": "CC0",
+  "author": "joyfulsquirrel",
+  "tags": "3d,opengameart,cc0,buildings,city,low poly",
+  "attr": "optional: joyfulsquirrel (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
