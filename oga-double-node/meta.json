@@ -1,0 +1,14 @@
+{
+  "name": "Double Node",
+  "file": "oga-double-node/oga-double-node.zip",
+  "zip": "oga-double-node.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/double-node",
+  "license": "CC0",
+  "author": "AntumDeluge",
+  "tags": "3d,opengameart,cc0,cube,cuboid,rectangular,node,minetest",
+  "attr": "optional: AntumDeluge (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

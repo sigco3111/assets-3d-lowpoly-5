@@ -1,0 +1,14 @@
+{
+  "name": "Gold Ingot",
+  "file": "oga-gold-ingot/oga-gold-ingot.zip",
+  "zip": "oga-gold-ingot.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/gold-ingot",
+  "license": "CC0",
+  "author": "inog",
+  "tags": "3d,opengameart,cc0,gold,ingot,metal,material,building",
+  "attr": "optional: inog (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

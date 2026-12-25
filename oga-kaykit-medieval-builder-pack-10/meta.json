@@ -1,0 +1,14 @@
+{
+  "name": "KayKit: Medieval Builder Pack 1.0",
+  "file": "release:oga-kaykit-medieval-builder-pack-10-v1/oga-kaykit-medieval-builder-pack-10.zip",
+  "zip": "oga-kaykit-medieval-builder-pack-10.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/kaykit-medieval-builder-pack-10",
+  "license": "CC0",
+  "author": "Kay Lousberg",
+  "tags": "3d,opengameart,cc0,rts,hex,Strategy,medieval,city",
+  "attr": "optional: Kay Lousberg (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

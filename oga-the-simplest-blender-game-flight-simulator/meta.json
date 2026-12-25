@@ -1,0 +1,14 @@
+{
+  "name": "The simplest blender game flight simulator",
+  "file": "oga-the-simplest-blender-game-flight-simulator/oga-the-simplest-blender-game-flight-simulator.zip",
+  "zip": "oga-the-simplest-blender-game-flight-simulator.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/the-simplest-blender-game-flight-simulator",
+  "license": "CC0",
+  "author": "mfonasd",
+  "tags": "3d,opengameart,cc0,Flight,simulator,airplane,aviation",
+  "attr": "optional: mfonasd (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

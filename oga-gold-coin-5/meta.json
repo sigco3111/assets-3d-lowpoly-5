@@ -1,0 +1,14 @@
+{
+  "name": "Gold Coin",
+  "file": "release:oga-gold-coin-5-v1/oga-gold-coin-5.zip",
+  "zip": "oga-gold-coin-5.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/gold-coin-5",
+  "license": "CC0",
+  "author": "rehcub",
+  "tags": "3d,opengameart,cc0,coin,gold",
+  "attr": "optional: rehcub (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

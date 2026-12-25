@@ -1,0 +1,14 @@
+{
+  "name": "wdf 21 flight simulator game",
+  "file": "release:oga-wdf-21-flight-simulator-game-v1/oga-wdf-21-flight-simulator-game.zip",
+  "zip": "oga-wdf-21-flight-simulator-game.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/wdf-21-flight-simulator-game",
+  "license": "CC0",
+  "author": "mfonasd",
+  "tags": "3d,opengameart,cc0,airplane,Flight,simulator,aviation",
+  "attr": "optional: mfonasd (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Control Board",
+  "file": "oga-control-board/oga-control-board.zip",
+  "zip": "oga-control-board.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/control-board",
+  "license": "CC0",
+  "author": "Tizzalicious",
+  "tags": "3d,opengameart,cc0,hardware,electronic,pc",
+  "attr": "optional: Tizzalicious (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

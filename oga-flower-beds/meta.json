@@ -1,0 +1,14 @@
+{
+  "name": "Flower beds",
+  "file": "oga-flower-beds/oga-flower-beds.zip",
+  "zip": "oga-flower-beds.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/flower-beds",
+  "license": "CC0",
+  "author": "davididev",
+  "tags": "3d,opengameart,cc0,flowers,model,bed,flower",
+  "attr": "optional: davididev (OpenGameArt)",
+  "date": "2026-12-25",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}
