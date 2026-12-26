@@ -1,0 +1,14 @@
+{
+  "name": "Medieval Houses",
+  "file": "release:oga-medieval-houses-v1/oga-medieval-houses.zip",
+  "zip": "oga-medieval-houses.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/medieval-houses",
+  "license": "CC-BY 3.0",
+  "author": "Glitch Squirrel",
+  "tags": "3d,opengameart,cc-by 3.0,town,city,building,home,medieval",
+  "attr": "required: Glitch Squirrel (OpenGameArt) https://opengameart.org/content/medieval-houses",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

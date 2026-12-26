@@ -1,0 +1,14 @@
+{
+  "name": "Table Set",
+  "file": "release:oga-table-set-v1/oga-table-set.zip",
+  "zip": "oga-table-set.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/table-set",
+  "license": "CC-BY 3.0",
+  "author": "lucaslm",
+  "tags": "3d,opengameart,cc-by 3.0,table,chair,furniture",
+  "attr": "required: lucaslm (OpenGameArt) https://opengameart.org/content/table-set",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

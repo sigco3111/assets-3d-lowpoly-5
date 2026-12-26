@@ -1,0 +1,14 @@
+{
+  "name": "3D Hexagonal tiles",
+  "file": "oga-3d-hexagonal-tiles/oga-3d-hexagonal-tiles.zip",
+  "zip": "oga-3d-hexagonal-tiles.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/3d-hexagonal-tiles",
+  "license": "CC-BY 3.0",
+  "author": "cicciobiliccio",
+  "tags": "3d,opengameart,cc-by 3.0,hexagon,tile",
+  "attr": "required: cicciobiliccio (OpenGameArt) https://opengameart.org/content/3d-hexagonal-tiles",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

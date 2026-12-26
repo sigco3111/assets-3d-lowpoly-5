@@ -1,0 +1,14 @@
+{
+  "name": "SmallRobo",
+  "file": "oga-smallrobo/oga-smallrobo.zip",
+  "zip": "oga-smallrobo.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/smallrobo",
+  "license": "CC-BY 3.0",
+  "author": "UnkleMikey",
+  "tags": "3d,opengameart,cc-by 3.0,android,robot,small",
+  "attr": "required: UnkleMikey (OpenGameArt) https://opengameart.org/content/smallrobo",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

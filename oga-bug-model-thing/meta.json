@@ -1,0 +1,14 @@
+{
+  "name": "Bug model thing",
+  "file": "release:oga-bug-model-thing-v1/oga-bug-model-thing.zip",
+  "zip": "oga-bug-model-thing.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/bug-model-thing",
+  "license": "CC-BY 3.0",
+  "author": "Sickmind33",
+  "tags": "3d,opengameart,cc-by 3.0,bug,model",
+  "attr": "required: Sickmind33 (OpenGameArt) https://opengameart.org/content/bug-model-thing",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

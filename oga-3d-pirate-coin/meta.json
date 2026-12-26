@@ -1,0 +1,14 @@
+{
+  "name": "3d Pirate Coin",
+  "file": "release:oga-3d-pirate-coin-v1/oga-3d-pirate-coin.zip",
+  "zip": "oga-3d-pirate-coin.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/3d-pirate-coin",
+  "license": "CC-BY 3.0",
+  "author": "acasas",
+  "tags": "3d,opengameart,cc-by 3.0,coin,hand painted,props,low poly,arcade",
+  "attr": "required: acasas (OpenGameArt) https://opengameart.org/content/3d-pirate-coin",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

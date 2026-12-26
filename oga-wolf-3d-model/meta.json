@@ -1,0 +1,14 @@
+{
+  "name": "Wolf 3D Model",
+  "file": "oga-wolf-3d-model/oga-wolf-3d-model.zip",
+  "zip": "oga-wolf-3d-model.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/wolf-3d-model",
+  "license": "CC-BY 3.0",
+  "author": "8tibGames",
+  "tags": "3d,opengameart,cc-by 3.0,wolf,low poly",
+  "attr": "required: 8tibGames (OpenGameArt) https://opengameart.org/content/wolf-3d-model",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Voxel Space Vessels",
+  "file": "oga-voxel-space-vessels/oga-voxel-space-vessels.zip",
+  "zip": "oga-voxel-space-vessels.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/voxel-space-vessels",
+  "license": "CC-BY 3.0",
+  "author": "ragarian",
+  "tags": "3d,opengameart,cc-by 3.0,MagicaVoxel,space,craft,space vessel",
+  "attr": "required: ragarian (OpenGameArt) https://opengameart.org/content/voxel-space-vessels",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

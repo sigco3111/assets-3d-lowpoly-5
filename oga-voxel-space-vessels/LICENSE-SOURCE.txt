@@ -1,0 +1,4 @@
+Source: https://opengameart.org/content/voxel-space-vessels
+Author: ragarian
+License: CC-BY 3.0 (stated on the source page)
+Retrieved: 2026-12-26

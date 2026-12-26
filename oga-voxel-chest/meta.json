@@ -1,0 +1,14 @@
+{
+  "name": "voxel chest",
+  "file": "oga-voxel-chest/oga-voxel-chest.zip",
+  "zip": "oga-voxel-chest.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/voxel-chest",
+  "license": "CC-BY 3.0",
+  "author": "hugosrnt",
+  "tags": "3d,opengameart,cc-by 3.0,qubicle,MagicaVoxel,voxelart,chest,.OBJ",
+  "attr": "required: hugosrnt (OpenGameArt) https://opengameart.org/content/voxel-chest",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

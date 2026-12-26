@@ -1,0 +1,14 @@
+{
+  "name": "Scifi Gun Pack",
+  "file": "oga-scifi-gun-pack/oga-scifi-gun-pack.zip",
+  "zip": "oga-scifi-gun-pack.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/scifi-gun-pack",
+  "license": "CC-BY 3.0",
+  "author": "Teh_Bucket",
+  "tags": "3d,opengameart,cc-by 3.0,gun,pistol,Sci-Fi,weapon,futuristic",
+  "attr": "required: Teh_Bucket (OpenGameArt) https://opengameart.org/content/scifi-gun-pack",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

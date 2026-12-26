@@ -1,0 +1,14 @@
+{
+  "name": "Godot low poly scene",
+  "file": "release:oga-godot-low-poly-scene-v1/oga-godot-low-poly-scene.zip",
+  "zip": "oga-godot-low-poly-scene.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/godot-low-poly-scene",
+  "license": "CC-BY 3.0",
+  "author": "aztecsensei",
+  "tags": "3d,opengameart,cc-by 3.0,low poly,RPG",
+  "attr": "required: aztecsensei (OpenGameArt) https://opengameart.org/content/godot-low-poly-scene",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

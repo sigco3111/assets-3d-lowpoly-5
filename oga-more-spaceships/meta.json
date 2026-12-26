@@ -1,0 +1,14 @@
+{
+  "name": "More Spaceships",
+  "file": "release:oga-more-spaceships-v1/oga-more-spaceships.zip",
+  "zip": "oga-more-spaceships.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/more-spaceships",
+  "license": "CC-BY 3.0",
+  "author": "Unnamed",
+  "tags": "3d,opengameart,cc-by 3.0,spaceships,space,Sci-Fi,battleship",
+  "attr": "required: Unnamed (OpenGameArt) https://opengameart.org/content/more-spaceships",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Chenille Couch",
+  "file": "release:oga-chenille-couch-v1/oga-chenille-couch.zip",
+  "zip": "oga-chenille-couch.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/chenille-couch",
+  "license": "CC-BY 3.0",
+  "author": "lucaslm",
+  "tags": "3d,opengameart,cc-by 3.0,sofa,couch,chenille,furniture",
+  "attr": "required: lucaslm (OpenGameArt) https://opengameart.org/content/chenille-couch",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}
