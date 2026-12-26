@@ -1,0 +1,14 @@
+{
+  "name": "Light Aircraft",
+  "file": "oga-light-aircraft/oga-light-aircraft.zip",
+  "zip": "oga-light-aircraft.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/light-aircraft",
+  "license": "CC0",
+  "author": "weirdybeardyman",
+  "tags": "3d,opengameart,cc0,plane,aeroplane,airplane",
+  "attr": "optional: weirdybeardyman (OpenGameArt)",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

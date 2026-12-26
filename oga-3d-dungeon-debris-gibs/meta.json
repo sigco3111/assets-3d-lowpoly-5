@@ -1,0 +1,14 @@
+{
+  "name": "3D dungeon debris - gibs",
+  "file": "oga-3d-dungeon-debris-gibs/oga-3d-dungeon-debris-gibs.zip",
+  "zip": "oga-3d-dungeon-debris-gibs.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/3d-dungeon-debris-gibs",
+  "license": "CC0",
+  "author": "Paul Wortmann",
+  "tags": "3d,opengameart,cc0,heart,lungs,gibs,corpse,dead",
+  "attr": "optional: Paul Wortmann (OpenGameArt)",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

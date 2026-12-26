@@ -1,0 +1,14 @@
+{
+  "name": "kitchen",
+  "file": "oga-kitchen/oga-kitchen.zip",
+  "zip": "oga-kitchen.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/kitchen",
+  "license": "CC-BY 3.0",
+  "author": "PaoloBalog",
+  "tags": "3d,opengameart,cc-by 3.0,lowpoly",
+  "attr": "required: PaoloBalog (OpenGameArt) https://opengameart.org/content/kitchen",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

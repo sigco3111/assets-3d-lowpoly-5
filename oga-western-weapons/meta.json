@@ -1,0 +1,14 @@
+{
+  "name": "Western Weapons",
+  "file": "oga-western-weapons/oga-western-weapons.zip",
+  "zip": "oga-western-weapons.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/western-weapons",
+  "license": "CC-BY 3.0",
+  "author": "Septh",
+  "tags": "3d,opengameart,cc-by 3.0,western,rifle,revolver,handpaint,lowpoly",
+  "attr": "required: Septh (OpenGameArt) https://opengameart.org/content/western-weapons",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

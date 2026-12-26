@@ -1,0 +1,14 @@
+{
+  "name": "Private Jet",
+  "file": "oga-private-jet/oga-private-jet.zip",
+  "zip": "oga-private-jet.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/private-jet",
+  "license": "CC0",
+  "author": "weirdybeardyman",
+  "tags": "3d,opengameart,cc0,jet,airplane,aeroplane,plane",
+  "attr": "optional: weirdybeardyman (OpenGameArt)",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

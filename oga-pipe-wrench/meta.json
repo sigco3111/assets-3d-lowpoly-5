@@ -1,0 +1,14 @@
+{
+  "name": "Pipe Wrench",
+  "file": "oga-pipe-wrench/oga-pipe-wrench.zip",
+  "zip": "oga-pipe-wrench.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/pipe-wrench",
+  "license": "CC-BY 3.0",
+  "author": "HippoDevelopment",
+  "tags": "3d,opengameart,cc-by 3.0,pipe wrench,wrench,tool,plumming",
+  "attr": "required: HippoDevelopment (OpenGameArt) https://opengameart.org/content/pipe-wrench",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

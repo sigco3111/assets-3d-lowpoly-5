@@ -1,0 +1,14 @@
+{
+  "name": "Toy plane",
+  "file": "oga-toy-plane/oga-toy-plane.zip",
+  "zip": "oga-toy-plane.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/toy-plane",
+  "license": "CC0",
+  "author": "weirdybeardyman",
+  "tags": "3d,opengameart,cc0,plane,aeroplane,airplane,toy",
+  "attr": "optional: weirdybeardyman (OpenGameArt)",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC0.",
+  "kind": "pack"
+}

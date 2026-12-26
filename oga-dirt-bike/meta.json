@@ -1,0 +1,14 @@
+{
+  "name": "Dirt Bike",
+  "file": "oga-dirt-bike/oga-dirt-bike.zip",
+  "zip": "oga-dirt-bike.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/dirt-bike",
+  "license": "CC-BY 3.0",
+  "author": "KhanInvader",
+  "tags": "3d,opengameart,cc-by 3.0,bike,Vehicle,car,blender,racing",
+  "attr": "required: KhanInvader (OpenGameArt) https://opengameart.org/content/dirt-bike",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}
