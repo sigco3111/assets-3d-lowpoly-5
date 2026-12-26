@@ -1,0 +1,14 @@
+{
+  "name": "Aliens models",
+  "file": "release:oga-aliens-models-v1/oga-aliens-models.zip",
+  "zip": "oga-aliens-models.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/aliens-models",
+  "license": "CC-BY 3.0",
+  "author": "knik1985",
+  "tags": "3d,opengameart,cc-by 3.0,alien,Enemy",
+  "attr": "required: knik1985 (OpenGameArt) https://opengameart.org/content/aliens-models",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

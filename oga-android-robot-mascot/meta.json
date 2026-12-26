@@ -1,0 +1,14 @@
+{
+  "name": "Android Robot Mascot",
+  "file": "oga-android-robot-mascot/oga-android-robot-mascot.zip",
+  "zip": "oga-android-robot-mascot.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/android-robot-mascot",
+  "license": "CC-BY 3.0",
+  "author": "MarshReaper",
+  "tags": "3d,opengameart,cc-by 3.0,android,mascot,robot,blender,.blend",
+  "attr": "required: MarshReaper (OpenGameArt) https://opengameart.org/content/android-robot-mascot",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Lionguard Shield",
+  "file": "oga-lionguard-shield/oga-lionguard-shield.zip",
+  "zip": "oga-lionguard-shield.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/lionguard-shield",
+  "license": "CC-BY 3.0",
+  "author": "Dmitry.Porotnikov",
+  "tags": "3d,opengameart,cc-by 3.0,shield,armory,medieval,knight,prop",
+  "attr": "required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/lionguard-shield",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

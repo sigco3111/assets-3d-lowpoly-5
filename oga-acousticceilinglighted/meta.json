@@ -1,0 +1,14 @@
+{
+  "name": "Acoustic_Ceiling_Lighted",
+  "file": "release:oga-acousticceilinglighted-v1/oga-acousticceilinglighted.zip",
+  "zip": "oga-acousticceilinglighted.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/acousticceilinglighted",
+  "license": "CC-BY 3.0",
+  "author": "matchaboy",
+  "tags": "3d,opengameart,cc-by 3.0,ceiling light",
+  "attr": "required: matchaboy (OpenGameArt) https://opengameart.org/content/acousticceilinglighted",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Red King",
+  "file": "release:oga-red-king-v1/oga-red-king.zip",
+  "zip": "oga-red-king.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/red-king",
+  "license": "CC-BY 3.0",
+  "author": "Dmitry.Porotnikov",
+  "tags": "3d,opengameart,cc-by 3.0,king,NPC,medieval,Fantasy,stylized",
+  "attr": "required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/red-king",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

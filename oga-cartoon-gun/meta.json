@@ -1,0 +1,14 @@
+{
+  "name": "Cartoon gun",
+  "file": "oga-cartoon-gun/oga-cartoon-gun.zip",
+  "zip": "oga-cartoon-gun.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/cartoon-gun",
+  "license": "CC-BY 3.0",
+  "author": "Kutejnikov",
+  "tags": "3d,opengameart,cc-by 3.0,gun,weapon,firearm,stylized,cartoon",
+  "attr": "required: Kutejnikov (OpenGameArt) https://opengameart.org/content/cartoon-gun",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

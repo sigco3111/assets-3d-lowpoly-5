@@ -1,0 +1,14 @@
+{
+  "name": "Undead Mage",
+  "file": "release:oga-undead-mage-v1/oga-undead-mage.zip",
+  "zip": "oga-undead-mage.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/undead-mage",
+  "license": "CC-BY 3.0",
+  "author": "Dmitry.Porotnikov",
+  "tags": "3d,opengameart,cc-by 3.0,undead,skeleton,posed,monster,mage",
+  "attr": "required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/undead-mage",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

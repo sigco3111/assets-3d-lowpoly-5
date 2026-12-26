@@ -1,0 +1,14 @@
+{
+  "name": "Saguaro Cactus Model",
+  "file": "release:oga-saguaro-cactus-model-v1/oga-saguaro-cactus-model.zip",
+  "zip": "oga-saguaro-cactus-model.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/saguaro-cactus-model",
+  "license": "CC-BY 3.0",
+  "author": "BJZilberman",
+  "tags": "3d,opengameart,cc-by 3.0,model,cactus,saguaro,western,wild west",
+  "attr": "required: BJZilberman (OpenGameArt) https://opengameart.org/content/saguaro-cactus-model",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

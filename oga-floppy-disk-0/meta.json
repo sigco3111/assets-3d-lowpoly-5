@@ -1,0 +1,14 @@
+{
+  "name": "Floppy Disk",
+  "file": "release:oga-floppy-disk-0-v1/oga-floppy-disk-0.zip",
+  "zip": "oga-floppy-disk-0.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/floppy-disk-0",
+  "license": "CC-BY 3.0",
+  "author": "Kutejnikov",
+  "tags": "3d,opengameart,cc-by 3.0,floppy,disk,lowpoly,low-poly,diskette",
+  "attr": "required: Kutejnikov (OpenGameArt) https://opengameart.org/content/floppy-disk-0",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

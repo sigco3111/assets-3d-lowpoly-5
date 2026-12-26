@@ -1,0 +1,14 @@
+{
+  "name": "Orcish Helm",
+  "file": "oga-orcish-helm/oga-orcish-helm.zip",
+  "zip": "oga-orcish-helm.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/orcish-helm",
+  "license": "CC-BY 3.0",
+  "author": "Dmitry.Porotnikov",
+  "tags": "3d,opengameart,cc-by 3.0,warcraft,warrior,Orc,helmet,Helm",
+  "attr": "required: Dmitry.Porotnikov (OpenGameArt) https://opengameart.org/content/orcish-helm",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

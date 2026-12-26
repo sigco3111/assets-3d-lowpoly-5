@@ -1,0 +1,14 @@
+{
+  "name": "Little House",
+  "file": "release:oga-little-house-v1/oga-little-house.zip",
+  "zip": "oga-little-house.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/little-house",
+  "license": "CC-BY 3.0",
+  "author": "Diskette96",
+  "tags": "3d,opengameart,cc-by 3.0,house,low-poly,low-poly-models",
+  "attr": "required: Diskette96 (OpenGameArt) https://opengameart.org/content/little-house",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

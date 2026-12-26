@@ -1,0 +1,14 @@
+{
+  "name": "Ballista Bolt",
+  "file": "oga-ballista-bolt/oga-ballista-bolt.zip",
+  "zip": "oga-ballista-bolt.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/ballista-bolt",
+  "license": "CC-BY 3.0",
+  "author": "Kutejnikov",
+  "tags": "3d,opengameart,cc-by 3.0,ballista,bolt,weapon,medieval,PBR",
+  "attr": "required: Kutejnikov (OpenGameArt) https://opengameart.org/content/ballista-bolt",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

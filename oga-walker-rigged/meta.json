@@ -1,0 +1,14 @@
+{
+  "name": "Walker (Rigged)",
+  "file": "release:oga-walker-rigged-v1/oga-walker-rigged.zip",
+  "zip": "oga-walker-rigged.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/walker-rigged",
+  "license": "CC-BY 3.0",
+  "author": "Soleam",
+  "tags": "3d,opengameart,cc-by 3.0,rigged,walker,scifi,blender",
+  "attr": "required: Soleam (OpenGameArt) https://opengameart.org/content/walker-rigged",
+  "date": "2026-12-26",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}
