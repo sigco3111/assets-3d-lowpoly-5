@@ -1,0 +1,14 @@
+{
+  "name": "GameTemplate_fps",
+  "file": "release:oga-gametemplatefps-v1/oga-gametemplatefps.zip",
+  "zip": "oga-gametemplatefps.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/gametemplatefps",
+  "license": "CC-BY 3.0",
+  "author": "KainEden",
+  "tags": "3d,opengameart,cc-by 3.0,fps",
+  "attr": "required: KainEden (OpenGameArt) https://opengameart.org/content/gametemplatefps",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

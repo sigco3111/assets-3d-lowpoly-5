@@ -1,0 +1,14 @@
+{
+  "name": "Facing Castle level",
+  "file": "release:oga-facing-castle-level-v1/oga-facing-castle-level.zip",
+  "zip": "oga-facing-castle-level.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/facing-castle-level",
+  "license": "CC-BY 3.0",
+  "author": "RiotDX",
+  "tags": "3d,opengameart,cc-by 3.0,castle,level,fps",
+  "attr": "required: RiotDX (OpenGameArt) https://opengameart.org/content/facing-castle-level",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

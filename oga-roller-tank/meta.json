@@ -1,0 +1,14 @@
+{
+  "name": "Roller Tank",
+  "file": "oga-roller-tank/oga-roller-tank.zip",
+  "zip": "oga-roller-tank.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/roller-tank",
+  "license": "CC-BY 3.0",
+  "author": "Danimal",
+  "tags": "3d,opengameart,cc-by 3.0,tank,mech,scifi,war,pixel",
+  "attr": "required: Danimal (OpenGameArt) https://opengameart.org/content/roller-tank",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

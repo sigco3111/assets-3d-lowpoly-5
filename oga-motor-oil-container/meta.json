@@ -1,0 +1,14 @@
+{
+  "name": "Motor Oil Container",
+  "file": "oga-motor-oil-container/oga-motor-oil-container.zip",
+  "zip": "oga-motor-oil-container.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/motor-oil-container",
+  "license": "CC-BY 3.0",
+  "author": "RDT",
+  "tags": "3d,opengameart,cc-by 3.0,oil,container,motor",
+  "attr": "required: RDT (OpenGameArt) https://opengameart.org/content/motor-oil-container",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

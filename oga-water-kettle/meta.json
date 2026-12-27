@@ -1,0 +1,14 @@
+{
+  "name": "Water Kettle",
+  "file": "oga-water-kettle/oga-water-kettle.zip",
+  "zip": "oga-water-kettle.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/water-kettle",
+  "license": "CC-BY 3.0",
+  "author": "RDT",
+  "tags": "3d,opengameart,cc-by 3.0,kettle,pot,water,tea,dishes",
+  "attr": "required: RDT (OpenGameArt) https://opengameart.org/content/water-kettle",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

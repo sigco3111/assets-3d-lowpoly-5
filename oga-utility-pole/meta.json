@@ -1,0 +1,14 @@
+{
+  "name": "Utility Pole",
+  "file": "oga-utility-pole/oga-utility-pole.zip",
+  "zip": "oga-utility-pole.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/utility-pole",
+  "license": "CC-BY 3.0",
+  "author": "RDT",
+  "tags": "3d,opengameart,cc-by 3.0,utility,pole,electricity,power,transmission",
+  "attr": "required: RDT (OpenGameArt) https://opengameart.org/content/utility-pole",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

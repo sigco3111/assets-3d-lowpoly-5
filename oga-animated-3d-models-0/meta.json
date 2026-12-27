@@ -1,0 +1,14 @@
+{
+  "name": "Animated 3D models",
+  "file": "release:oga-animated-3d-models-0-v1/oga-animated-3d-models-0.zip",
+  "zip": "oga-animated-3d-models-0.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/animated-3d-models-0",
+  "license": "CC-BY 3.0",
+  "author": "OlyaK",
+  "tags": "3d,opengameart,cc-by 3.0,animation",
+  "attr": "required: OlyaK (OpenGameArt) https://opengameart.org/content/animated-3d-models-0",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

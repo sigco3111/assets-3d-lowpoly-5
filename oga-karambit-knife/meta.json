@@ -1,0 +1,14 @@
+{
+  "name": "Karambit Knife",
+  "file": "oga-karambit-knife/oga-karambit-knife.zip",
+  "zip": "oga-karambit-knife.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/karambit-knife",
+  "license": "CC-BY 3.0",
+  "author": "JoshAS",
+  "tags": "3d,opengameart,cc-by 3.0,knife,weapon,fps",
+  "attr": "required: JoshAS (OpenGameArt) https://opengameart.org/content/karambit-knife",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

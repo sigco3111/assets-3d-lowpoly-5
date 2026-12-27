@@ -1,0 +1,14 @@
+{
+  "name": "Plastic Container",
+  "file": "oga-plastic-container/oga-plastic-container.zip",
+  "zip": "oga-plastic-container.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/plastic-container",
+  "license": "CC-BY 3.0",
+  "author": "RDT",
+  "tags": "3d,opengameart,cc-by 3.0,container,plastic,box,crate",
+  "attr": "required: RDT (OpenGameArt) https://opengameart.org/content/plastic-container",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Salt & Pepper Mill",
+  "file": "oga-salt-pepper-mill/oga-salt-pepper-mill.zip",
+  "zip": "oga-salt-pepper-mill.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/salt-pepper-mill",
+  "license": "CC-BY 3.0",
+  "author": "RDT",
+  "tags": "3d,opengameart,cc-by 3.0,Mill,grinder,salt,pepper,kitchen",
+  "attr": "required: RDT (OpenGameArt) https://opengameart.org/content/salt-pepper-mill",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

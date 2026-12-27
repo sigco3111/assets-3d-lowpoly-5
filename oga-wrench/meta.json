@@ -1,0 +1,14 @@
+{
+  "name": "Wrench",
+  "file": "oga-wrench/oga-wrench.zip",
+  "zip": "oga-wrench.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/wrench",
+  "license": "CC-BY 3.0",
+  "author": "RDT",
+  "tags": "3d,opengameart,cc-by 3.0,wrench,spanner,tool,grip,settings",
+  "attr": "required: RDT (OpenGameArt) https://opengameart.org/content/wrench",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

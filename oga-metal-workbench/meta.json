@@ -1,0 +1,14 @@
+{
+  "name": "Metal Workbench",
+  "file": "oga-metal-workbench/oga-metal-workbench.zip",
+  "zip": "oga-metal-workbench.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/metal-workbench",
+  "license": "CC-BY 3.0",
+  "author": "RDT",
+  "tags": "3d,opengameart,cc-by 3.0,workbench,garage,cabinet,toolbox",
+  "attr": "required: RDT (OpenGameArt) https://opengameart.org/content/metal-workbench",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

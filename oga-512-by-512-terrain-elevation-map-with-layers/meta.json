@@ -1,0 +1,14 @@
+{
+  "name": "512 by 512 terrain elevation map with layers.",
+  "file": "oga-512-by-512-terrain-elevation-map-with-layers/oga-512-by-512-terrain-elevation-map-with-layers.zip",
+  "zip": "oga-512-by-512-terrain-elevation-map-with-layers.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers",
+  "license": "CC-BY 3.0",
+  "author": "Blindman67",
+  "tags": "3d,opengameart,cc-by 3.0,heightmap",
+  "attr": "required: Blindman67 (OpenGameArt) https://opengameart.org/content/512-by-512-terrain-elevation-map-with-layers",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

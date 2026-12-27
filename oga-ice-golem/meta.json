@@ -1,0 +1,14 @@
+{
+  "name": "Ice Golem",
+  "file": "oga-ice-golem/oga-ice-golem.zip",
+  "zip": "oga-ice-golem.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/ice-golem",
+  "license": "CC-BY 3.0",
+  "author": "UnkleMikey",
+  "tags": "3d,opengameart,cc-by 3.0,golem,ice,Enemy,Character,humanoid",
+  "attr": "required: UnkleMikey (OpenGameArt) https://opengameart.org/content/ice-golem",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

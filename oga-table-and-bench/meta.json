@@ -1,0 +1,14 @@
+{
+  "name": "Table and Bench",
+  "file": "oga-table-and-bench/oga-table-and-bench.zip",
+  "zip": "oga-table-and-bench.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/table-and-bench",
+  "license": "CC-BY 3.0",
+  "author": "PagDev",
+  "tags": "3d,opengameart,cc-by 3.0,bench,table,specular,normal,blender",
+  "attr": "required: PagDev (OpenGameArt) https://opengameart.org/content/table-and-bench",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}

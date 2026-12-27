@@ -1,0 +1,14 @@
+{
+  "name": "Steamengine",
+  "file": "oga-steamengine/oga-steamengine.zip",
+  "zip": "oga-steamengine.zip",
+  "preview": "preview.png",
+  "url": "https://opengameart.org/content/steamengine",
+  "license": "CC-BY 3.0",
+  "author": "Crossmeadow",
+  "tags": "3d,opengameart,cc-by 3.0,steamengine,steam,engine,lowpoly",
+  "attr": "required: Crossmeadow (OpenGameArt) https://opengameart.org/content/steamengine",
+  "date": "2026-12-27",
+  "notes": "OpenGameArt 3D art. Source page states license: CC-BY 3.0.",
+  "kind": "pack"
+}
