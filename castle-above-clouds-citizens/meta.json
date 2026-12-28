@@ -1,0 +1,15 @@
+{
+ "name": "「구름 위의 성」 기사·경비병·하인 3종 (애니메이션 포함)",
+ "slug": "castle-above-clouds-citizens",
+ "zip": "castle-above-clouds-citizens.zip",
+ "file": "release:pack-castle-above-clouds/castle-above-clouds-citizens.zip",
+ "author": "by__Rx / Leonardo Carvalho / 각색 Kiara Marku",
+ "url": "https://github.com/KiaraMarku/castle-above-the-clouds",
+ "license": "CC-BY 4.0",
+ "attr": "필수: Leonardo Carvalho 원본 · 각색 Kiara Marku, by__Rx 원본 · 각색 Kiara Marku (CC BY 4.0, ZIP의 CREDITS.md에 모델별 원본 링크·변경 사항)",
+ "date": "2026-12-28",
+ "tags": "3d,character,animated,rigged,skinned,medieval,knight,guard,servant,npc,glb,pbr,castle-above-clouds,중세,캐릭터,애니메이션,리깅,npc",
+ "notes": "「구름 위의 성」을 걷는 기사·경비병·하인 3종입니다. 세 모델 모두 스킨(46개 본)과 게임에 들어 있던  원작 게임은 본 행렬을 프레임별 팔레트 텍스처로 구워 재생합니다. 이 팩은 그 팔레트를 표준 glTF 스킨과 애니메이션 채널로 옮긴 것으로, 클립 이름과 길이(idle 6.58s·walk 1.16s·guard 4.90s)는 게임 값 그대로입니다. 애니메이션 없이 열면 idle 첫 프레임 자세로 보입니다. 게임 코드·배경·소품·음원은 들어 있지 않습니다.",
+ "preview": "castle-above-clouds-citizens/preview.png",
+ "kind": "pack"
+}
